@@ -1,0 +1,1666 @@
+{
+  "episode": "EP03: How a rocket gets caught (Starship Flight 15, 2026)",
+  "sources": [
+    {
+      "id": "AIAA",
+      "title": "SpaceX achieves first Starship tower catch (Aerospace America, AIAA, 14 Nov 2026)",
+      "url": "https://aerospaceamerica.aiaa.org/spacex-achieves-first-starship-tower-catch/",
+      "kind": "secondary",
+      "opened": "2026-11-29"
+    },
+    {
+      "id": "SFN",
+      "title": "Live coverage: Starship Flight 15 attempts to recover full vehicle in double launch pad catch (Spaceflight Now, 13-15 Nov 2026)",
+      "url": "https://spaceflightnow.com/2026/11/13/live-coverage-starship-flight-15-attempts-to-recover-full-vehicle-in-double-launch-pad-catch/",
+      "kind": "secondary",
+      "opened": "2026-11-29"
+    },
+    {
+      "id": "PAYLOAD",
+      "title": "SpaceX successfully catches Starship upper stage (Payload, 14 Nov 2026)",
+      "url": "https://payloadspace.com/spacex-successfully-catches-starship-upper-stage/",
+      "kind": "secondary",
+      "opened": "2026-11-29"
+    },
+    {
+      "id": "EXTERRA",
+      "title": "Starship Upper Stage Caught By Launch Tower After 22.5 Hours In Orbit (Journal of Space Commerce, citing SpaceX's release, 16 Nov 2026)",
+      "url": "https://www.exterrajsc.com/p/starship-upper-stage-caught-by-launch",
+      "kind": "secondary",
+      "opened": "2026-11-29"
+    },
+    {
+      "id": "NWN",
+      "title": "Half the Double Catch Worked as Starship Flight 15 Brings Ship Home From Orbit for the First Time (Nature World News, 17 Nov 2026)",
+      "url": "https://www.natureworldnews.com/articles/73881/20261117/half-double-catch-worked-starship-flight-15-brings-ship-home-orbit-first-time.htm",
+      "kind": "secondary",
+      "opened": "2026-11-29"
+    },
+    {
+      "id": "SPACECOM15",
+      "title": "SpaceX launches Starship on ambitious 22-hour Flight 15 test, but aborts booster 'chopsticks' catch (Space.com, 13 Nov 2026)",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-15-chopsticks-double-catch-super-heavy-ship",
+      "kind": "secondary",
+      "opened": "2026-11-29"
+    },
+    {
+      "id": "SPACECOM-PHOTOS",
+      "title": "Relive Starship's historic Flight 15 with our best photos from launch and 'Mechazilla' tower catch (Space.com)",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/relive-starships-historic-flight-15-with-our-best-photos-from-launch-and-mechazilla-tower-catch",
+      "kind": "secondary",
+      "opened": "2026-11-29"
+    },
+    {
+      "id": "TECHTIMES15",
+      "title": "SpaceX Starship Tower Catch Succeeds After 14 Orbits, but Booster Is Lost to Fuel Shortfall (Tech Times, 15 Nov 2026)",
+      "url": "https://www.techtimes.com/articles/330764/20261115/spacex-starship-tower-catch-succeeds-after-14-orbits-booster-lost-fuel-shortfall.htm",
+      "kind": "secondary",
+      "opened": "2026-11-29"
+    },
+    {
+      "id": "KEEPTRACK",
+      "title": "Tower Catches Ship 42 in Starship First, Space Brief (KeepTrack, 15 Nov 2026, citing Ars Technica)",
+      "url": "https://keeptrack.space/space-brief/space-brief-2026-11-15",
+      "kind": "secondary",
+      "opened": "2026-11-29"
+    },
+    {
+      "id": "ALJ",
+      "title": "SpaceX's Starship captured by launchpad arms in dramatic first (Al Jazeera, AP and Reuters, 15 Nov 2026)",
+      "url": "https://www.aljazeera.com/news/2026/11/15/spacexs-starship-captured-by-launchpad-arms-in-dramatic-first",
+      "kind": "secondary",
+      "opened": "2026-11-29"
+    },
+    {
+      "id": "CBS-AP",
+      "title": "SpaceX catches Starship after orbit in historic first as booster explodes over Gulf (TNND/CBS Austin, citing AP, 14 Nov 2026)",
+      "url": "https://cbsaustin.com/news/nation-world/spacex-catches-starship-after-orbit-in-historic-first-as-booster-explodes-over-gulf",
+      "kind": "secondary",
+      "opened": "2026-11-29"
+    },
+    {
+      "id": "EARTHSKY",
+      "title": "Glorious Starship capture: SpaceX makes spaceflight history again (EarthSky)",
+      "url": "https://earthsky.org/space/glorious-starship-capture-spacex-makes-spaceflight-history-again/",
+      "kind": "secondary",
+      "opened": "2026-11-29"
+    },
+    {
+      "id": "SPACENEXUS",
+      "title": "Starship Flight 15: First Ship Catch, Booster in the Gulf (SpaceNexus; compiles SpaceX posts on X and Launch Library 2)",
+      "url": "https://spacenexus.us/blog/starship-flight-15-booster-diverts-ship-in-orbit-catch-ahead",
+      "kind": "secondary",
+      "opened": "2026-11-29"
+    },
+    {
+      "id": "TESLARATI15",
+      "title": "SpaceX makes history, catching Starship from orbit for the first time (Teslarati, 14 Nov 2026)",
+      "url": "https://www.teslarati.com/spacex-catches-starship-first/",
+      "kind": "secondary",
+      "opened": "2026-11-29"
+    },
+    {
+      "id": "TESLARATIPRE",
+      "title": "SpaceX showcases exactly how it plans to catch Starship next month (Teslarati, 20 Oct 2026)",
+      "url": "https://www.teslarati.com/spacex-starship-tower-catch-flight-15/",
+      "kind": "secondary",
+      "opened": "2026-11-29"
+    },
+    {
+      "id": "TESLANORTH",
+      "title": "SpaceX Puts Flight 15 Ship-Catch Odds at 50-60% After Flight 14 (Tesla North, 15 Sep 2026)",
+      "url": "https://teslanorth.com/2026/09/15/spacex-flight-15-ship-catch-odds/",
+      "kind": "secondary",
+      "opened": "2026-11-29"
+    },
+    {
+      "id": "SPO",
+      "title": "Starship IFT-15 is in Orbit: Will it be 'Caught' When It Returns to Earth? (SpacePolicyOnline, 13-14 Nov 2026)",
+      "url": "https://spacepolicyonline.com/?p=91790",
+      "kind": "secondary",
+      "opened": "2026-11-29"
+    },
+    {
+      "id": "UT",
+      "title": "SpaceX Launches Starship But Passes Up Booster Catch for Safety's Sake (Universe Today, 13 Nov 2026)",
+      "url": "https://www.universetoday.com/articles/spacex-launches-starship-but-passes-up-booster-catch-for-safetys-sake",
+      "kind": "secondary",
+      "opened": "2026-11-29"
+    },
+    {
+      "id": "NEXTSF",
+      "title": "Starship Flight 15 (Starlink Group 31-2), Next Spaceflight",
+      "url": "https://nextspaceflight.com/launches/details/8403/",
+      "kind": "reference",
+      "opened": "2026-11-29"
+    },
+    {
+      "id": "CIMSS",
+      "title": "Satellite signatures of the SpaceX Starship Flight 15 launch (CIMSS Satellite Blog, UW-Madison, GOES-19 data, 13 Nov 2026)",
+      "url": "https://cimss.ssec.wisc.edu/satellite-blog/archives/72995",
+      "kind": "primary",
+      "opened": "2026-11-29"
+    },
+    {
+      "id": "SCIAM",
+      "title": "SpaceX launches Starship V3, the world's most powerful and tallest rocket ever (Scientific American, 22 May 2026)",
+      "url": "https://www.scientificamerican.com/article/spacex-launches-starship-v3-the-worlds-most-powerful-and-tallest-rocket-ever/",
+      "kind": "secondary",
+      "opened": "2026-11-29"
+    },
+    {
+      "id": "WIKISSC",
+      "title": "SpaceX Starship (spacecraft) (Wikipedia, consulted 29 Nov 2026)",
+      "url": "https://en.wikipedia.org/wiki/SpaceX_Starship_(spacecraft)",
+      "kind": "reference",
+      "opened": "2026-11-29"
+    },
+    {
+      "id": "SPACECOMTILE",
+      "title": "SpaceX's Hexagon Tiles for Starship Heat Shield Pass Fiery Test (Space.com, 22 Mar 2019)",
+      "url": "https://www.space.com/spacex-starship-hexagon-heat-shield-tile-test.html",
+      "kind": "secondary",
+      "opened": "2026-11-29"
+    },
+    {
+      "id": "MIGFLUG",
+      "title": "How Starship's Heat Shield Works, and What Flight 13 Showed (MiGFlug)",
+      "url": "https://migflug.com/afterburner/starship-heat-shield-tiles-reentry-flight-13/",
+      "kind": "secondary",
+      "opened": "2026-11-29"
+    },
+    {
+      "id": "NBF2019",
+      "title": "SpaceX switching to thin tile heat shield instead of active cooling (NextBigFuture, quoting Elon Musk's 25 Jul 2019 posts)",
+      "url": "https://www.nextbigfuture.com/2019/07/spacex-switching-to-thin-tile-heat-shield-instead-of-active-cooling.html",
+      "kind": "secondary",
+      "opened": "2026-11-29"
+    },
+    {
+      "id": "PAYLOAD-TPS",
+      "title": "Don't forget to file your TPS reports (Payload)",
+      "url": "https://payloadspace.com/dont-forget-to-file-your-tps-reports/",
+      "kind": "secondary",
+      "opened": "2026-11-29"
+    },
+    {
+      "id": "TIKR",
+      "title": "Musk Agrees Starship's Heat Shield Hit a '99.995% Reliability Rate' on Its First Catch (TIKR, quoting Tim Dodd)",
+      "url": "https://www.tikr.com/blog/musk-agrees-starships-heat-shield-hit-a-99-995-reliability-rate-on-its-first-catch",
+      "kind": "secondary",
+      "opened": "2026-11-29"
+    },
+    {
+      "id": "NASA-KSC-TPS",
+      "title": "Thermal Protection System, Space Shuttle tiles (NASA Kennedy Space Center fact sheet)",
+      "url": "https://www3.nasa.gov/centers/kennedy/pdf/167473main_TPS-08.pdf",
+      "kind": "primary",
+      "opened": "2026-11-29"
+    },
+    {
+      "id": "NASA-STS1",
+      "title": "The Flight of STS-1: Thermal Protection System (NASA History)",
+      "url": "https://www.nasa.gov/history/sts1/pages/tps.html",
+      "kind": "primary",
+      "opened": "2026-11-29"
+    },
+    {
+      "id": "NASA-08PD1970",
+      "title": "BRI-18 Space Shuttle tile glowing after oven bake, KSC-08pd1970 (NASA/Jim Grossmann, 2008)",
+      "url": "https://images.nasa.gov/details/KSC-08pd1970",
+      "kind": "primary",
+      "opened": "2026-11-29"
+    },
+    {
+      "id": "NASA-ED08",
+      "title": "Technician inspects Endeavour's thermal tiles after landing at Edwards AFB, ED08-0306-37 (NASA/Tony Landis, 2008)",
+      "url": "https://images.nasa.gov/details/ED08-0306-37",
+      "kind": "primary",
+      "opened": "2026-11-29"
+    },
+    {
+      "id": "NASA-ACD25",
+      "title": "NASA, SpaceX Advance Wind Tunnel Tests at NASA Ames, ACD25-0156-005 (NASA/Brandon Torres, 2025)",
+      "url": "https://images.nasa.gov/details/ACD25-0156-005",
+      "kind": "primary",
+      "opened": "2026-11-29"
+    },
+    {
+      "id": "NASA-ISS",
+      "title": "The launch of the SpaceX Starship 6 rocket seen from the space station, iss072e220043 (NASA/Don Pettit, 2024)",
+      "url": "https://images.nasa.gov/details/iss072e220043",
+      "kind": "primary",
+      "opened": "2026-11-29"
+    },
+    {
+      "id": "NASA-KSH",
+      "title": "NASA Marshall Thermal Engineering Lab Provides Key Insight to Human Landing System, _KSH0087 (NASA/Ken Hall, 2024)",
+      "url": "https://images.nasa.gov/details/_KSH0087",
+      "kind": "primary",
+      "opened": "2026-11-29"
+    },
+    {
+      "id": "NASA-REL",
+      "title": "NASA Marches Toward Artemis III Mission in 2027, Names Crew Members (NASA release 26-048, 9 Jun 2026)",
+      "url": "https://www.nasa.gov/news-release/nasa-marches-toward-artemis-iii-mission-in-2027-names-crew-members/",
+      "kind": "primary",
+      "opened": "2026-11-29"
+    },
+    {
+      "id": "NASA-HLS",
+      "title": "How NASA's Artemis III Lander Test Will Pave Way for Moon Landings (NASA HLS Program, 15 Jul 2026)",
+      "url": "https://www.nasa.gov/directorates/esdmd/artemis-campaign-development-division/human-landing-system-program/how-nasas-artemis-iii-lander-test-will-pave-way-for-moon-landings/",
+      "kind": "primary",
+      "opened": "2026-11-29"
+    },
+    {
+      "id": "PLANETARY",
+      "title": "SpaceX's Starship test flight succeeds despite not reaching orbit (The Planetary Society)",
+      "url": "https://www.planetary.org/articles/starship-first-integrated-test-flight",
+      "kind": "secondary",
+      "opened": "2026-11-29"
+    },
+    {
+      "id": "WCCF",
+      "title": "Watch SpaceX's Starship Blow Up In HD Courtesy of NASA's Plane (Wccftech, 2023)",
+      "url": "https://wccftech.com/watch-spacexs-starship-blow-up-in-hd-courtesy-of-nasas-plane/",
+      "kind": "secondary",
+      "opened": "2026-11-29"
+    },
+    {
+      "id": "BGR",
+      "title": "Why SpaceX Wants To Catch Starship Instead Of Giving It Landing Legs (BGR, 11 Oct 2026)",
+      "url": "https://www.bgr.com/2279871/why-spacex-plans-to-catch-starship-instead-of-landing-legs/",
+      "kind": "secondary",
+      "opened": "2026-11-29"
+    },
+    {
+      "id": "TC2020",
+      "title": "Elon Musk says SpaceX will attempt to recover Super Heavy rocket by catching it with launch tower (TechCrunch, 30 Dec 2020)",
+      "url": "https://techcrunch.com/2020/12/30/elon-musk-says-spacex-will-attempt-to-recover-super-heavy-rocket-by-catching-it-with-launch-tower",
+      "kind": "secondary",
+      "opened": "2026-11-29"
+    },
+    {
+      "id": "NSFPAD2",
+      "title": "Starbase Pad 2: Design Advancements from Pad 1 (NASASpaceflight, Aug 2025)",
+      "url": "https://www.nasaspaceflight.com/2025/08/starbase-pad-2-advancements-pad-1/",
+      "kind": "secondary",
+      "opened": "2026-11-29"
+    },
+    {
+      "id": "ALJ2",
+      "title": "'Almost magic' as SpaceX craft caught mid-air: Why it matters (Al Jazeera, 15 Nov 2026)",
+      "url": "https://www.aljazeera.com/news/2026/11/15/almost-magic-as-spacex-craft-caught-mid-air-why-it-matters",
+      "kind": "secondary",
+      "opened": "2026-11-29"
+    }
+  ],
+  "claims": [
+    {
+      "id": "hook:82a06a9a",
+      "seg": "hook",
+      "text": "This ship just came back from orbit.",
+      "status": "framing",
+      "sources": [],
+      "note": ""
+    },
+    {
+      "id": "hook:7712b303",
+      "seg": "hook",
+      "text": "Belly first, wrapped in plasma.",
+      "status": "verified",
+      "sources": [
+        "AIAA",
+        "SPACECOM-PHOTOS"
+      ],
+      "note": "Nave reentra de barriga; o lado do vento brilha laranja de gás aquecido (AIAA)."
+    },
+    {
+      "id": "hook2:72767db0",
+      "seg": "hook2",
+      "text": "The day before, its booster, the part SpaceX had caught before, was meant to fly home to the tower.",
+      "status": "verified",
+      "sources": [
+        "SPO",
+        "TESLARATIPRE",
+        "SPACECOM15"
+      ],
+      "note": "Plano: booster voltaria à torre cerca de 6,5 min depois (SFN/Space.com). Boosters já tinham sido pegos 3 vezes (Flights 5, 7, 8)."
+    },
+    {
+      "id": "hook3:2e6f8f5a",
+      "seg": "hook3",
+      "text": "Instead, it gave up on its own, and was destroyed just above the Gulf.",
+      "status": "verified",
+      "sources": [
+        "EXTERRA",
+        "NWN",
+        "CBS-AP",
+        "SFN"
+      ],
+      "note": "Abort automático da GNC (release da SpaceX via Exterra); FTS destruiu o booster poucos pés acima da água (NWN); AP/SFN: explodiu antes de tocar a água."
+    },
+    {
+      "id": "hook3:0e21fd6d",
+      "seg": "hook3",
+      "text": "So what chance did the ship have?",
+      "status": "framing",
+      "sources": [],
+      "note": ""
+    },
+    {
+      "id": "hook5:919f01c9",
+      "seg": "hook5",
+      "text": "It circled the Earth fourteen times.",
+      "status": "verified",
+      "sources": [
+        "AIAA",
+        "SPACECOM15",
+        "PAYLOAD",
+        "ALJ"
+      ],
+      "note": "14 órbitas/voltas."
+    },
+    {
+      "id": "hook5:ed426366",
+      "seg": "hook5",
+      "text": "Then it fell back in, wrapped in fire.",
+      "status": "framing",
+      "sources": [],
+      "note": ""
+    },
+    {
+      "id": "hook7:3fe57d9d",
+      "seg": "hook7",
+      "text": "Twenty-two and a half hours after launch, it dropped out of the clouds.",
+      "status": "verified",
+      "sources": [
+        "AIAA",
+        "EXTERRA",
+        "NWN",
+        "SPACECOM-PHOTOS"
+      ],
+      "note": "22,5 h (AIAA, release SpaceX via Exterra). Saiu das nuvens antes do catch (Space.com, KeepTrack)."
+    },
+    {
+      "id": "hook7:38ee5079",
+      "seg": "hook7",
+      "text": "The tower's arms began to close.",
+      "status": "framing",
+      "sources": [],
+      "note": ""
+    },
+    {
+      "id": "hook8:9f55d6e3",
+      "seg": "hook8",
+      "text": "Did it work?",
+      "status": "framing",
+      "sources": [],
+      "note": ""
+    },
+    {
+      "id": "hook8:9f01f7c3",
+      "seg": "hook8",
+      "text": "To understand how, we have to cut it open.",
+      "status": "removed",
+      "sources": [],
+      "note": "[no longer in script]"
+    },
+    {
+      "id": "launch:67f3db64",
+      "seg": "launch",
+      "text": "Friday the thirteenth, November twenty twenty-six.",
+      "status": "verified",
+      "sources": [
+        "SPACECOM15",
+        "SFN",
+        "NEXTSF"
+      ],
+      "note": "13/11/2026 foi sexta-feira (conferido no calendário)."
+    },
+    {
+      "id": "launch:043ac71d",
+      "seg": "launch",
+      "text": "Starbase, Texas.",
+      "status": "verified",
+      "sources": [
+        "SFN",
+        "NEXTSF"
+      ],
+      "note": "Pad 2, Starbase, Texas."
+    },
+    {
+      "id": "launch:600aac09",
+      "seg": "launch",
+      "text": "Starship Flight fifteen lifts off.",
+      "status": "verified",
+      "sources": [
+        "SFN",
+        "SPACECOM15"
+      ],
+      "note": ""
+    },
+    {
+      "id": "goes:606d0747",
+      "seg": "goes",
+      "text": "This is the real launch, seen by the weather satellite GOES-nineteen.",
+      "status": "verified",
+      "sources": [
+        "CIMSS"
+      ],
+      "note": "GOES-19 (GOES-East), imagens ABI de 22:46 a 22:51 UTC. A cena usa render próprio dos dados NOAA."
+    },
+    {
+      "id": "goes:3b380dad",
+      "seg": "goes",
+      "text": "That bright speck is the heat of the booster's engines.",
+      "status": "verified",
+      "sources": [
+        "CIMSS"
+      ],
+      "note": "Assinatura térmica/refletância do booster em 12 das 16 bandas do ABI."
+    },
+    {
+      "id": "goes2:61135735",
+      "seg": "goes2",
+      "text": "And that round cloud is exhaust from the moment the stages split, and the booster turned back.",
+      "status": "verified",
+      "sources": [
+        "CIMSS"
+      ],
+      "note": "Nuvem quase circular de exaustão rica em vapor d'água, logo depois de 22:49 UTC: hot staging + boostback."
+    },
+    {
+      "id": "stack:6bab3ea4",
+      "seg": "stack",
+      "text": "Starship has two stages.",
+      "status": "verified",
+      "sources": [
+        "SCIAM",
+        "NEXTSF"
+      ],
+      "note": ""
+    },
+    {
+      "id": "stack:27392d02",
+      "seg": "stack",
+      "text": "The Super Heavy booster, with thirty-three Raptor engines.",
+      "status": "verified",
+      "sources": [
+        "SCIAM",
+        "SPACECOM15"
+      ],
+      "note": "33 Raptor 3."
+    },
+    {
+      "id": "stack:dff85d9b",
+      "seg": "stack",
+      "text": "And on top, the ship, with six.",
+      "status": "verified",
+      "sources": [
+        "SCIAM",
+        "EXTERRA"
+      ],
+      "note": "Seis Raptors na nave (hot staging com os seis, release SpaceX)."
+    },
+    {
+      "id": "size:7220aed2",
+      "seg": "size",
+      "text": "Stacked, it stands about four hundred and eight feet tall.",
+      "status": "verified",
+      "sources": [
+        "SCIAM",
+        "UT"
+      ],
+      "note": "SciAm: 408 ft (124 m). Universe Today arredonda para 407 ft. 'About' cobre a diferença."
+    },
+    {
+      "id": "tests:734d8951",
+      "seg": "tests",
+      "text": "Starship has been flying test flights since twenty twenty-three.",
+      "status": "verified",
+      "sources": [
+        "PLANETARY",
+        "WCCF"
+      ],
+      "note": "1º voo integrado: 20/04/2023."
+    },
+    {
+      "id": "tests:c327d184",
+      "seg": "tests",
+      "text": "NASA filmed this early one from a high-altitude jet.",
+      "status": "verified",
+      "sources": [
+        "WCCF",
+        "PLANETARY"
+      ],
+      "note": "Vídeo do avião de grande altitude WB-57 da NASA (obtido via FOIA pela The Launch Pad). Domínio público (obra da NASA)."
+    },
+    {
+      "id": "iss:a804532c",
+      "seg": "iss",
+      "text": "An astronaut on the space station even photographed one from orbit.",
+      "status": "verified",
+      "sources": [
+        "NASA-ISS"
+      ],
+      "note": "Foto de Don Pettit (NASA), ISS."
+    },
+    {
+      "id": "iss:2c561f1f",
+      "seg": "iss",
+      "text": "That's Flight six, in twenty twenty-four.",
+      "status": "verified",
+      "sources": [
+        "NASA-ISS"
+      ],
+      "note": "Flight 6, 19/11/2024."
+    },
+    {
+      "id": "plan:a975c674",
+      "seg": "plan",
+      "text": "The plan for Flight fifteen was a first: a double catch.",
+      "status": "verified",
+      "sources": [
+        "UT",
+        "SPACECOM15",
+        "SPO"
+      ],
+      "note": "UT: seria o 1º voo a pegar os dois estágios."
+    },
+    {
+      "id": "plan:b5d0f07e",
+      "seg": "plan",
+      "text": "The booster, minutes after launch.",
+      "status": "verified",
+      "sources": [
+        "SPO",
+        "SPACECOM15"
+      ],
+      "note": "Booster minutos depois do lançamento (~6,5 min)."
+    },
+    {
+      "id": "plan:487df1f4",
+      "seg": "plan",
+      "text": "The ship, the next day.",
+      "status": "verified",
+      "sources": [
+        "SPO",
+        "SPACECOM15"
+      ],
+      "note": "Nave no dia seguinte (~22,5 h)."
+    },
+    {
+      "id": "plan:89ab9f79",
+      "seg": "plan",
+      "text": "Both grabbed by the tower's arms, nicknamed the chopsticks.",
+      "status": "verified",
+      "sources": [
+        "PAYLOAD",
+        "SPACECOM15"
+      ],
+      "note": "Braços 'chopsticks' (apelido)."
+    },
+    {
+      "id": "history:fefc6fb6",
+      "seg": "history",
+      "text": "Towers had caught boosters three times before, on Flights five, seven and eight.",
+      "status": "verified",
+      "sources": [
+        "SPO",
+        "TESLARATIPRE",
+        "UT"
+      ],
+      "note": "Flights 5, 7 e 8 (IFT-5, -7, -8)."
+    },
+    {
+      "id": "history:260111d7",
+      "seg": "history",
+      "text": "Never a ship coming back from orbit.",
+      "status": "verified",
+      "sources": [
+        "NWN",
+        "AIAA"
+      ],
+      "note": ""
+    },
+    {
+      "id": "odds:accda753",
+      "seg": "odds",
+      "text": "Before launch, Elon Musk called the ship catch more likely than not.",
+      "status": "verified",
+      "sources": [
+        "TESLARATIPRE",
+        "TESLANORTH"
+      ],
+      "note": "Teslarati: 'more likely than not'."
+    },
+    {
+      "id": "odds:d7a8fe8b",
+      "seg": "odds",
+      "text": "Fifty to sixty percent.",
+      "status": "verified",
+      "sources": [
+        "TESLANORTH",
+        "TESLARATIPRE"
+      ],
+      "note": "Musk no All-In Summit (set/2026): 'at least 50 or 60 percent'."
+    },
+    {
+      "id": "cutopen:ed292b1c",
+      "seg": "cutopen",
+      "text": "So how do you catch a ship falling from orbit?",
+      "status": "framing",
+      "sources": [],
+      "note": ""
+    },
+    {
+      "id": "cutopen:78d96a11",
+      "seg": "cutopen",
+      "text": "Let's cut it open.",
+      "status": "framing",
+      "sources": [],
+      "note": ""
+    },
+    {
+      "id": "tiles:307d0ead",
+      "seg": "tiles",
+      "text": "Start with the belly.",
+      "status": "framing",
+      "sources": [],
+      "note": ""
+    },
+    {
+      "id": "tiles:b27a39ea",
+      "seg": "tiles",
+      "text": "It's covered in about eighteen thousand hexagonal tiles of silica-based ceramic.",
+      "status": "verified",
+      "sources": [
+        "AIAA",
+        "TIKR",
+        "WIKISSC"
+      ],
+      "note": "AIAA (Flight 15): 18.000 telhas hexagonais de cerâmica; TIKR cita Tim Dodd sobre este voo: 'about 18,000 tiles'. Sílica: Wikipedia. A SpaceX não publicou contagem própria para o V3; a Wikipedia dá o número para versão anterior. 'About' fica (nota nas RESEARCH NOTES)."
+    },
+    {
+      "id": "shuttletile:b7f52550",
+      "seg": "shuttletile",
+      "text": "It's a cousin of what the Space Shuttle used.",
+      "status": "verified",
+      "sources": [
+        "PAYLOAD-TPS",
+        "NASA-KSC-TPS",
+        "WIKISSC"
+      ],
+      "note": "Payload: telhas do Starship 'based on those developed by NASA for the space shuttle'. NASA: telhas do Shuttle de fibra de sílica."
+    },
+    {
+      "id": "shuttletile:2529a7f7",
+      "seg": "shuttletile",
+      "text": "This Shuttle tile is still glowing after coming out of a test oven.",
+      "status": "removed",
+      "sources": [
+        "NASA-08PD1970"
+      ],
+      "note": "Legenda NASA: a telha BRI-18 brilha depois de assar num forno da oficina de telhas do KSC para ser preparada para instalação, não num 'test oven'. Sugestão: 'after coming out of an oven'. [substituída na 2ª rodada, 29/11]"
+    },
+    {
+      "id": "shuttletile2:545b7dc9",
+      "seg": "shuttletile2",
+      "text": "Silica tiles like these are light, and terrible at carrying heat.",
+      "status": "verified",
+      "sources": [
+        "NASA-KSC-TPS",
+        "NASA-STS1"
+      ],
+      "note": "NASA KSC: a LI-900 (sílica) foi projetada para 'minimize thermal conductivity and weight'; densidade 9 lb/ft³ (STS-1)."
+    },
+    {
+      "id": "shuttletile2:9deb16b8",
+      "seg": "shuttletile2",
+      "text": "That's the point.",
+      "status": "framing",
+      "sources": [],
+      "note": ""
+    },
+    {
+      "id": "hex:0c60346e",
+      "seg": "hex",
+      "text": "Why hexagons?",
+      "status": "framing",
+      "sources": [],
+      "note": ""
+    },
+    {
+      "id": "hex:15618704",
+      "seg": "hex",
+      "text": "Elon Musk said it leaves no straight path for hot gas to accelerate through the gaps.",
+      "status": "verified",
+      "sources": [
+        "SPACECOMTILE",
+        "MIGFLUG"
+      ],
+      "note": "Musk, 2019: 'no straight path for hot gas to accelerate through the gaps'."
+    },
+    {
+      "id": "gaps:c267eaff",
+      "seg": "gaps",
+      "text": "The tiles are pinned on with small gaps, so they can expand.",
+      "status": "verified",
+      "sources": [
+        "WIKISSC",
+        "MIGFLUG"
+      ],
+      "note": "Presas com pinos, pequenos vãos para dilatação (Wikipedia); 'pins that hold Starship's hexagonal tiles' (MiGFlug)."
+    },
+    {
+      "id": "gaps:2f1417ee",
+      "seg": "gaps",
+      "text": "Underneath sits a backup layer, in case heat gets through.",
+      "status": "verified",
+      "sources": [
+        "WIKISSC",
+        "PAYLOAD-TPS"
+      ],
+      "note": "Camada ablativa secundária sob as telhas (Wikipedia; Musk via Payload: 'adding a layer of ablative material between the tiles and the vehicle')."
+    },
+    {
+      "id": "topside:fe13e144",
+      "seg": "topside",
+      "text": "Only the belly gets tiles.",
+      "status": "verified",
+      "sources": [
+        "NBF2019",
+        "AIAA"
+      ],
+      "note": "Musk 2019: 'Thin tiles on windward side of ship & nothing on leeward'. AIAA: lado do vento protegido pelas telhas."
+    },
+    {
+      "id": "topside:f7f30e58",
+      "seg": "topside",
+      "text": "The ship comes in belly first, so the top is bare stainless steel.",
+      "status": "verified",
+      "sources": [
+        "NBF2019",
+        "MIGFLUG",
+        "AIAA"
+      ],
+      "note": "Lado de sotavento sem telhas: aço inox."
+    },
+    {
+      "id": "inspection:f7011928",
+      "seg": "inspection",
+      "text": "Shuttle tiles were checked by hand, on the ground.",
+      "status": "verified",
+      "sources": [
+        "NASA-ED08",
+        "NASA-KSC-TPS"
+      ],
+      "note": "Técnico checa as telhas do ventre do Endeavour após o pouso (NASA ED08-0306-37); medições de degrau e vão feitas por técnicos (NASA KSC)."
+    },
+    {
+      "id": "checkup:de4da416",
+      "seg": "checkup",
+      "text": "This ship got its checkup in orbit.",
+      "status": "verified",
+      "sources": [
+        "NWN",
+        "TESLARATI15"
+      ],
+      "note": "Fotos do escudo térmico tiradas por satélites em órbita, antes da reentrada."
+    },
+    {
+      "id": "checkup:ba886f47",
+      "seg": "checkup",
+      "text": "Three of its twenty-six Starlink satellites carried cameras, and photographed the heat shield.",
+      "status": "verified",
+      "sources": [
+        "NWN",
+        "SPACECOM15",
+        "UT"
+      ],
+      "note": "3 de 26 Starlink V3 com câmeras."
+    },
+    {
+      "id": "checkup:b8939b24",
+      "seg": "checkup",
+      "text": "SpaceX said it looked good.",
+      "status": "verified",
+      "sources": [
+        "NWN",
+        "TESLARATI15",
+        "TECHTIMES15"
+      ],
+      "note": "SpaceX: escudo 'in good shape'/'in good condition'."
+    },
+    {
+      "id": "plasma:1911f213",
+      "seg": "plasma",
+      "text": "On the way down, the air in front of the ship is squeezed so hard it glows.",
+      "status": "framing",
+      "sources": [
+        "AIAA"
+      ],
+      "note": "Explicação física geral (compressão do ar e plasma), sem número. AIAA confirma o brilho laranja na reentrada."
+    },
+    {
+      "id": "plasma:2b970300",
+      "seg": "plasma",
+      "text": "That's plasma, the orange glow on the live stream.",
+      "status": "verified",
+      "sources": [
+        "AIAA",
+        "SPACECOM-PHOTOS"
+      ],
+      "note": ""
+    },
+    {
+      "id": "flaps:a82388df",
+      "seg": "flaps",
+      "text": "To steer, the ship has four flaps, two near the nose and two at the tail.",
+      "status": "verified",
+      "sources": [
+        "WIKISSC",
+        "TESLARATIPRE"
+      ],
+      "note": "4 flaps: 2 dianteiros, 2 traseiros (Wikipedia); 'forward and aft flaps steering' (Teslarati)."
+    },
+    {
+      "id": "flaps:f9c396b6",
+      "seg": "flaps",
+      "text": "They work like a skydiver's arms and legs.",
+      "status": "verified",
+      "sources": [
+        "WIKISSC",
+        "TESLARATIPRE"
+      ],
+      "note": "Analogia usada pela pesquisa."
+    },
+    {
+      "id": "bellyflop:fe7898e6",
+      "seg": "bellyflop",
+      "text": "It falls flat, belly down.",
+      "status": "verified",
+      "sources": [
+        "AIAA",
+        "TESLARATIPRE"
+      ],
+      "note": "Belly flop horizontal."
+    },
+    {
+      "id": "bellyflop:c181f6fa",
+      "seg": "bellyflop",
+      "text": "The belly-flop.",
+      "status": "framing",
+      "sources": [],
+      "note": ""
+    },
+    {
+      "id": "bellyflop:0394c8ff",
+      "seg": "bellyflop",
+      "text": "Maximum drag, so the air does the braking, without burning fuel.",
+      "status": "verified",
+      "sources": [
+        "TESLARATIPRE",
+        "WIKISSC"
+      ],
+      "note": "Explicação física do arrasto (sem número)."
+    },
+    {
+      "id": "flip:c9074bd0",
+      "seg": "flip",
+      "text": "Near the ground, three Raptor engines relight.",
+      "status": "verified",
+      "sources": [
+        "PAYLOAD",
+        "EXTERRA",
+        "KEEPTRACK"
+      ],
+      "note": "3 Raptors para o flip e descida lenta."
+    },
+    {
+      "id": "flip:4ecea5e4",
+      "seg": "flip",
+      "text": "They swing the ship upright, and slow it to a hover beside the tower.",
+      "status": "verified",
+      "sources": [
+        "PAYLOAD",
+        "EXTERRA",
+        "EARTHSKY"
+      ],
+      "note": "'fired its engines to hover' antes do catch (EarthSky)."
+    },
+    {
+      "id": "relight:7abd6332",
+      "seg": "relight",
+      "text": "Relighting engines after almost a day in space is hard.",
+      "status": "verified",
+      "sources": [
+        "SPACECOM15",
+        "EXTERRA"
+      ],
+      "note": "Voo de ~22 h; religar Raptors no espaço é ponto de teste do voo."
+    },
+    {
+      "id": "relight:a434de76",
+      "seg": "relight",
+      "text": "SpaceX hasn't said exactly how it did it on this flight.",
+      "status": "verified",
+      "sources": [
+        "EXTERRA",
+        "SPACENEXUS"
+      ],
+      "note": "Nenhuma fonte aberta traz detalhe da SpaceX sobre como religou."
+    },
+    {
+      "id": "pins:833bd457",
+      "seg": "pins",
+      "text": "Here's the strange part.",
+      "status": "framing",
+      "sources": [],
+      "note": ""
+    },
+    {
+      "id": "pins:875b006c",
+      "seg": "pins",
+      "text": "The ship doesn't land on the arms.",
+      "status": "verified",
+      "sources": [
+        "KEEPTRACK",
+        "ALJ2"
+      ],
+      "note": ""
+    },
+    {
+      "id": "pins:3e697590",
+      "seg": "pins",
+      "text": "It hangs from them, by catch pins that rest on top.",
+      "status": "verified",
+      "sources": [
+        "KEEPTRACK",
+        "NSFPAD2",
+        "TESLARATIPRE",
+        "ALJ2"
+      ],
+      "note": "KeepTrack (cita Ars): únicos pontos de contato eram dois 'nubs' de ~1 pé, um de cada lado; NSF: Pad 2 centraliza os 'vehicle catch pins'; Teslarati: Ship 42 já tinha ficado pendurado nos chopsticks no teste de set/2026; Al Jazeera: 'hooked onto the tower's arms'. Sem número nem tamanho na fala."
+    },
+    {
+      "id": "why:573e3b22",
+      "seg": "why",
+      "text": "Why not landing legs?",
+      "status": "framing",
+      "sources": [],
+      "note": ""
+    },
+    {
+      "id": "why:3b3232c2",
+      "seg": "why",
+      "text": "Legs are weight.",
+      "status": "verified",
+      "sources": [
+        "BGR",
+        "TC2020"
+      ],
+      "note": ""
+    },
+    {
+      "id": "why:5af1944d",
+      "seg": "why",
+      "text": "Every kilogram you leave off can go to cargo, or fuel.",
+      "status": "verified",
+      "sources": [
+        "BGR",
+        "TC2020"
+      ],
+      "note": "BGR: sem pernas, mais carga ou mais combustível."
+    },
+    {
+      "id": "why2:774d7105",
+      "seg": "why2",
+      "text": "And it comes back to the tower that stacks it, ready to fly again, like an airliner.",
+      "status": "verified",
+      "sources": [
+        "BGR",
+        "TC2020",
+        "AIAA"
+      ],
+      "note": "Reuso rápido na torre; 'airline-like' (BGR), 'just like an airplane' (Tice, AIAA). É a meta de projeto."
+    },
+    {
+      "id": "risk:bc1fc624",
+      "seg": "risk",
+      "text": "The catch?",
+      "status": "framing",
+      "sources": [],
+      "note": ""
+    },
+    {
+      "id": "risk:3048148e",
+      "seg": "risk",
+      "text": "It puts the risk on the tower.",
+      "status": "verified",
+      "sources": [
+        "AIAA",
+        "UT"
+      ],
+      "note": ""
+    },
+    {
+      "id": "risk:76deb569",
+      "seg": "risk",
+      "text": "So the vehicles follow abort rules that protect the pad.",
+      "status": "verified",
+      "sources": [
+        "AIAA",
+        "UT"
+      ],
+      "note": "Tice: o booster 'autonomously followed safety protocols and protected the pad'."
+    },
+    {
+      "id": "boostback:61d3839a",
+      "seg": "boostback",
+      "text": "Which brings us back to the booster.",
+      "status": "framing",
+      "sources": [],
+      "note": ""
+    },
+    {
+      "id": "boostback:1a0fa801",
+      "seg": "boostback",
+      "text": "It relit thirty-two of its thirty-three engines for the boostback, the burn that turns it toward home.",
+      "status": "verified",
+      "sources": [
+        "EXTERRA",
+        "PAYLOAD"
+      ],
+      "note": "32 de 33 (release SpaceX)."
+    },
+    {
+      "id": "lowfuel:3859395c",
+      "seg": "lowfuel",
+      "text": "But the burn ended early, on a low fuel mass alarm.",
+      "status": "verified",
+      "sources": [
+        "EXTERRA",
+        "PAYLOAD",
+        "AIAA"
+      ],
+      "note": "'low fuel mass'."
+    },
+    {
+      "id": "lowfuel:248e4c0d",
+      "seg": "lowfuel",
+      "text": "Without enough push, the booster wasn't lined up to reach the tower.",
+      "status": "verified",
+      "sources": [
+        "SFN",
+        "TECHTIMES15",
+        "SPO"
+      ],
+      "note": "SFN: 'not where it needed to be'; Tech Times: 'out of position'."
+    },
+    {
+      "id": "gnc:abe3bb83",
+      "seg": "gnc",
+      "text": "So its own guidance software triggered an automatic abort, and steered it out to sea.",
+      "status": "verified",
+      "sources": [
+        "EXTERRA",
+        "PAYLOAD",
+        "SFN"
+      ],
+      "note": "GNC acionou abort automático durante a costa e desviou para o mar. Huot depois disse que a CAUSA não foi problema de GNC (a GNC só acionou o abort)."
+    },
+    {
+      "id": "gnc:a6cb4d25",
+      "seg": "gnc",
+      "text": "No person made that call.",
+      "status": "verified",
+      "sources": [
+        "AIAA",
+        "EXTERRA"
+      ],
+      "note": "Tice: 'autonomously followed safety protocols'."
+    },
+    {
+      "id": "gnc:c452f955",
+      "seg": "gnc",
+      "text": "The rule did.",
+      "status": "framing",
+      "sources": [
+        "AIAA"
+      ],
+      "note": "Fecho retórico da frase anterior (Tice: o booster seguiu os protocolos de forma autônoma)."
+    },
+    {
+      "id": "windtunnel:20a0dd0e",
+      "seg": "windtunnel",
+      "text": "Bringing a booster home is delicate aerodynamics.",
+      "status": "verified",
+      "sources": [
+        "NASA-ACD25"
+      ],
+      "note": "Testes sobre forças aerodinâmicas na reentrada do booster."
+    },
+    {
+      "id": "windtunnel:ae4a53c0",
+      "seg": "windtunnel",
+      "text": "NASA even tested a small model of this booster version in a wind tunnel.",
+      "status": "verified",
+      "sources": [
+        "NASA-ACD25"
+      ],
+      "note": "Modelo em escala 1,2% do Super Heavy Version 3, NASA Ames, 2025."
+    },
+    {
+      "id": "musk:a906eb3e",
+      "seg": "musk",
+      "text": "Elon Musk blamed slight underperformance of the engines.",
+      "status": "verified",
+      "sources": [
+        "NWN",
+        "TESLARATI15"
+      ],
+      "note": "'Slight underperformance of engines on this flight is the reason.'"
+    },
+    {
+      "id": "musk:219a51c4",
+      "seg": "musk",
+      "text": "The root cause is still under investigation.",
+      "status": "verified",
+      "sources": [
+        "EXTERRA",
+        "AIAA",
+        "PAYLOAD"
+      ],
+      "note": "Situação em 29/11/2026."
+    },
+    {
+      "id": "t0:a5817804",
+      "seg": "t0",
+      "text": "Now, the whole flight, in order.",
+      "status": "framing",
+      "sources": [],
+      "note": ""
+    },
+    {
+      "id": "t0:50358728",
+      "seg": "t0",
+      "text": "Liftoff: four forty-seven p.m., Central time.",
+      "status": "verified",
+      "sources": [
+        "SFN",
+        "SPACECOM15",
+        "UT",
+        "NEXTSF"
+      ],
+      "note": "22:47:36 UTC = 16:47 CST."
+    },
+    {
+      "id": "tbooster:56e8dfc9",
+      "seg": "tbooster",
+      "text": "Six and a half minutes in, the booster hovered over the Gulf, shut down, and its flight termination system fired.",
+      "status": "verified",
+      "sources": [
+        "NWN",
+        "EXTERRA",
+        "PAYLOAD",
+        "SPACECOM15"
+      ],
+      "note": "~6,5 min (NWN; Space.com). Pairou, motores cortaram, FTS disparou (release SpaceX via Exterra)."
+    },
+    {
+      "id": "tbooster:bd7767ba",
+      "seg": "tbooster",
+      "text": "SpaceX called it a splashdown.",
+      "status": "verified",
+      "sources": [
+        "SPACENEXUS",
+        "SFN",
+        "SPO"
+      ],
+      "note": "Posts da SpaceX: 'diverted to an offshore splashdown' e 'Landing burn and splashdown for Super Heavy Booster 22'."
+    },
+    {
+      "id": "tbooster:d624f9e1",
+      "seg": "tbooster",
+      "text": "Reuters reported it was destroyed just above the water.",
+      "status": "removed",
+      "sources": [
+        "NWN",
+        "SFN",
+        "CBS-AP",
+        "ALJ"
+      ],
+      "note": "Não foi possível abrir matéria da Reuters com essa frase (a Reuters só aparece na versão AP+Reuters da Al Jazeera, que diz 'self-destruction' sem 'just above the water'). O fato é confirmado por NWN ('a few feet above the water'), SFN e AP ('exploded before reaching the water'). Sugestão: 'News reports said it was destroyed just above the water.' [substituída na 2ª rodada, 29/11]"
+    },
+    {
+      "id": "torbit:4e1fa98b",
+      "seg": "torbit",
+      "text": "The ship reached orbit, about a hundred and seventy miles up, and released twenty-six Starlink satellites.",
+      "status": "verified",
+      "sources": [
+        "SPACENEXUS",
+        "SPACECOM15",
+        "NEXTSF"
+      ],
+      "note": "SpaceX: '~275 km orbit' (≈171 mi). AP: cerca de 165 mi; NWN: 171 a 173 mi. Vale o oficial."
+    },
+    {
+      "id": "tgo:ac0fc7ee",
+      "seg": "tgo",
+      "text": "The next afternoon, with the heat shield looking good, the team gave the go to come home.",
+      "status": "verified",
+      "sources": [
+        "SPACENEXUS",
+        "TECHTIMES15",
+        "NWN"
+      ],
+      "note": "Go para voltar às 19:18 UTC (13:18 CST) de 14/11, depois da revisão das fotos do escudo."
+    },
+    {
+      "id": "tgo:9500019d",
+      "seg": "tgo",
+      "text": "One Raptor fired for ten seconds to leave orbit.",
+      "status": "verified",
+      "sources": [
+        "AIAA",
+        "EXTERRA",
+        "TECHTIMES15"
+      ],
+      "note": "10 s, 1 Raptor sea-level."
+    },
+    {
+      "id": "treentry:9b021edc",
+      "seg": "treentry",
+      "text": "It hit the atmosphere over the Pacific, then crossed Baja California and northern Mexico, faster than sound.",
+      "status": "verified",
+      "sources": [
+        "AIAA",
+        "SFN"
+      ],
+      "note": "Pacífico; Baja e norte do México (AIAA); voo supersônico sobre o México (SFN)."
+    },
+    {
+      "id": "tswoosh:07ccdc51",
+      "seg": "tswoosh",
+      "text": "Over the Gulf, it swung around in a wide turn, to approach Starbase from the sea, not over land.",
+      "status": "verified",
+      "sources": [
+        "AIAA",
+        "PAYLOAD",
+        "EXTERRA"
+      ],
+      "note": "'Swoosh' sobre o Golfo para chegar a Starbase pelo mar."
+    },
+    {
+      "id": "tfinal:ecd0a2a8",
+      "seg": "tfinal",
+      "text": "Belly-flop.",
+      "status": "verified",
+      "sources": [
+        "AIAA",
+        "TESLARATIPRE"
+      ],
+      "note": ""
+    },
+    {
+      "id": "tfinal:f300473c",
+      "seg": "tfinal",
+      "text": "The engines light.",
+      "status": "verified",
+      "sources": [
+        "PAYLOAD",
+        "EXTERRA"
+      ],
+      "note": ""
+    },
+    {
+      "id": "tfinal:a435d82c",
+      "seg": "tfinal",
+      "text": "The ship flips upright.",
+      "status": "verified",
+      "sources": [
+        "PAYLOAD",
+        "EXTERRA",
+        "SPACECOM-PHOTOS"
+      ],
+      "note": ""
+    },
+    {
+      "id": "tfinal:ba90fd16",
+      "seg": "tfinal",
+      "text": "And less than a minute after it breaks through the clouds,",
+      "status": "removed",
+      "sources": [
+        "KEEPTRACK",
+        "SPACECOM-PHOTOS"
+      ],
+      "note": "'Less than a minute' só aparece na KeepTrack citando a Ars (2ª mão, 1 fonte). Payload e Exterra não dão esse tempo. Space.com confirma que a nave rompeu as nuvens e logo fez o flip. Sugestão: 'And moments after it breaks through the clouds,'. [substituída na 2ª rodada, 29/11]"
+    },
+    {
+      "id": "reveal:f6ff75b9",
+      "seg": "reveal",
+      "text": "the arms close.",
+      "status": "verified",
+      "sources": [
+        "SFN",
+        "PAYLOAD"
+      ],
+      "note": ""
+    },
+    {
+      "id": "reveal:e88f4976",
+      "seg": "reveal",
+      "text": "And hold.",
+      "status": "verified",
+      "sources": [
+        "SFN",
+        "PAYLOAD"
+      ],
+      "note": ""
+    },
+    {
+      "id": "reveal:22d28d9d",
+      "seg": "reveal",
+      "text": "Ship forty-two was caught.",
+      "status": "verified",
+      "sources": [
+        "SFN",
+        "NWN",
+        "SPO"
+      ],
+      "note": "Ship 42."
+    },
+    {
+      "id": "reveal:4659d358",
+      "seg": "reveal",
+      "text": "Saturday, November fourteenth, three twenty p.m.",
+      "status": "verified",
+      "sources": [
+        "SFN",
+        "NWN",
+        "PAYLOAD",
+        "SPACENEXUS"
+      ],
+      "note": "15:20 CST (SFN, NWN; Payload/Tech Times 16:20 ET; T+22:32:34 da SpaceX = 21:20:10 UTC). AIAA diz 3:29 e Space.com 'cerca de 4:18 EST': fora do padrão, nas RESEARCH NOTES."
+    },
+    {
+      "id": "reveal:dfd518d7",
+      "seg": "reveal",
+      "text": "Central time.",
+      "status": "framing",
+      "sources": [],
+      "note": ""
+    },
+    {
+      "id": "shuttle:35665ac1",
+      "seg": "shuttle",
+      "text": "Is that a first?",
+      "status": "framing",
+      "sources": [],
+      "note": "Pergunta retórica."
+    },
+    {
+      "id": "shuttle:16a5ab3e",
+      "seg": "shuttle",
+      "text": "Careful.",
+      "status": "framing",
+      "sources": [],
+      "note": ""
+    },
+    {
+      "id": "shuttle:fa2c9a94",
+      "seg": "shuttle",
+      "text": "The Space Shuttle came back from orbit too.",
+      "status": "verified",
+      "sources": [
+        "NASA-ED08",
+        "NASA-STS1"
+      ],
+      "note": "O orbitador voltava da órbita."
+    },
+    {
+      "id": "shuttle:2de35e3a",
+      "seg": "shuttle",
+      "text": "But it landed on a runway.",
+      "status": "verified",
+      "sources": [
+        "NASA-ED08",
+        "NASA-STS1"
+      ],
+      "note": "Pousava em pista (ex.: Endeavour em Edwards, 2008)."
+    },
+    {
+      "id": "first:eb5e8486",
+      "seg": "first",
+      "text": "This was the first time an upper stage came back from orbit and was caught by a tower at its launch site.",
+      "status": "verified",
+      "sources": [
+        "AIAA",
+        "PAYLOAD",
+        "TESLARATI15",
+        "EARTHSKY"
+      ],
+      "note": "AIAA: 'first ever recovery of a ship at the launch site'; Teslarati: ninguém tinha devolvido e pegado um estágio superior no local de lançamento; EarthSky: primeira vez que um estágio superior orbital é pego no ar no local de lançamento. Evitamos 'first upper stage to return from orbit' (Shuttle)."
+    },
+    {
+      "id": "nasa:563ece17",
+      "seg": "nasa",
+      "text": "NASA is watching.",
+      "status": "verified",
+      "sources": [
+        "NWN",
+        "UT"
+      ],
+      "note": "Isaacman elogiou o voo."
+    },
+    {
+      "id": "nasa:3ddc4bfd",
+      "seg": "nasa",
+      "text": "Starship is the base of its Moon lander.",
+      "status": "verified",
+      "sources": [
+        "NASA-HLS",
+        "NASA-REL"
+      ],
+      "note": ""
+    },
+    {
+      "id": "nasa:248a0069",
+      "seg": "nasa",
+      "text": "In twenty twenty-seven, on Artemis three, an Orion capsule is set to dock with a Starship test vehicle in low Earth orbit.",
+      "status": "verified",
+      "sources": [
+        "NASA-REL",
+        "NASA-HLS"
+      ],
+      "note": "2027, órbita baixa, Orion acopla com o 'Starship pathfinder' / 'test lander'."
+    },
+    {
+      "id": "nasa2:7b0f42cf",
+      "seg": "nasa2",
+      "text": "NASA has tested insulation for the lunar version in its labs.",
+      "status": "verified",
+      "sources": [
+        "NASA-KSH"
+      ],
+      "note": "Laboratório Hi-TTeMP, NASA Marshall, 2024."
+    },
+    {
+      "id": "nasa2:8addaa94",
+      "seg": "nasa2",
+      "text": "Still to come: refueling a Starship in orbit.",
+      "status": "verified",
+      "sources": [
+        "NWN",
+        "SPACENEXUS"
+      ],
+      "note": "Transferência de propelente em órbita ainda não demonstrada."
+    },
+    {
+      "id": "unknown:3841ce9a",
+      "seg": "unknown",
+      "text": "What shape Ship forty-two is in, and whether it flies again, SpaceX hasn't said.",
+      "status": "verified",
+      "sources": [
+        "SPACENEXUS",
+        "EXTERRA"
+      ],
+      "note": "Sem declaração da SpaceX sobre o estado do Ship 42 ou reuso até 29/11/2026."
+    },
+    {
+      "id": "twist:9f69fa81",
+      "seg": "twist",
+      "text": "The booster, the part they'd done before, never made it home.",
+      "status": "verified",
+      "sources": [
+        "SPO",
+        "EXTERRA",
+        "NWN"
+      ],
+      "note": ""
+    },
+    {
+      "id": "twist:e05a3043",
+      "seg": "twist",
+      "text": "The ship, the part no one had done, did.",
+      "status": "verified",
+      "sources": [
+        "AIAA",
+        "PAYLOAD"
+      ],
+      "note": ""
+    },
+    {
+      "id": "question:665bd6a2",
+      "seg": "question",
+      "text": "Now go back to that booster.",
+      "status": "framing",
+      "sources": [],
+      "note": ""
+    },
+    {
+      "id": "question:672b33b1",
+      "seg": "question",
+      "text": "Short on fuel, out of position, heading for the tower.",
+      "status": "verified",
+      "sources": [
+        "EXTERRA",
+        "SFN"
+      ],
+      "note": "Resumo do que já foi checado."
+    },
+    {
+      "id": "question:47e7acd6",
+      "seg": "question",
+      "text": "Its software had to choose.",
+      "status": "framing",
+      "sources": [],
+      "note": ""
+    },
+    {
+      "id": "choice:8a52d238",
+      "seg": "choice",
+      "text": "If you wrote that rule, what would it say?",
+      "status": "framing",
+      "sources": [],
+      "note": ""
+    },
+    {
+      "id": "choice:d2da2749",
+      "seg": "choice",
+      "text": "A: abort to the sea, lose the booster, protect the tower.",
+      "status": "framing",
+      "sources": [],
+      "note": ""
+    },
+    {
+      "id": "choice:035baead",
+      "seg": "choice",
+      "text": "B: go for the catch, save the booster, risk the tower.",
+      "status": "framing",
+      "sources": [],
+      "note": ""
+    },
+    {
+      "id": "choice:541b7722",
+      "seg": "choice",
+      "text": "Tell me in the comments.",
+      "status": "framing",
+      "sources": [],
+      "note": ""
+    },
+    {
+      "id": "signoff:5a31f94d",
+      "seg": "signoff",
+      "text": "Everything has an inside.",
+      "status": "framing",
+      "sources": [],
+      "note": ""
+    },
+    {
+      "id": "signoff:8399ac2b",
+      "seg": "signoff",
+      "text": "This was Cutplane.",
+      "status": "framing",
+      "sources": [],
+      "note": "Assinatura do canal."
+    },
+    {
+      "id": "shuttletile:eec4f316",
+      "seg": "shuttletile",
+      "text": "This Shuttle tile is still glowing after coming out of an oven.",
+      "status": "verified",
+      "sources": [
+        "NASA-08PD1970"
+      ],
+      "note": "2ª rodada: legenda NASA (KSC-08pd1970): telha BRI-18 ainda brilhando depois de assar num forno de 2.200 graus na oficina de telhas do KSC."
+    },
+    {
+      "id": "tbooster:b7bbfb07",
+      "seg": "tbooster",
+      "text": "News reports said it was destroyed just above the water.",
+      "status": "verified",
+      "sources": [
+        "NWN",
+        "SFN",
+        "CBS-AP"
+      ],
+      "note": "2ª rodada: NWN 'a few feet above the water'; SFN e AP 'exploded before reaching the water'."
+    },
+    {
+      "id": "tfinal:24f1215b",
+      "seg": "tfinal",
+      "text": "And moments after it breaks through the clouds,",
+      "status": "verified",
+      "sources": [
+        "SPACECOM-PHOTOS",
+        "KEEPTRACK"
+      ],
+      "note": "2ª rodada: Space.com: rompeu as nuvens e acendeu os motores para o flip; KeepTrack (cita Ars): catch menos de 1 min depois das nuvens (sem número na fala)."
+    },
+    {
+      "id": "hook8:577b89d0",
+      "seg": "hook8",
+      "text": "To find out, we have to look inside.",
+      "status": "framing",
+      "sources": [],
+      "note": ""
+    }
+  ],
+  "slug": "ep03-starship-tower-catch",
+  "notes": "Main sources: SpaceX's own Flight 15 updates (its news release as quoted by The Journal of Space Commerce, and its posts on X as compiled by SpaceNexus; SpaceX's mission page and X could not be opened directly), Spaceflight Now, Aerospace America (AIAA), Payload, Space.com, the CIMSS satellite blog (NOAA GOES-19 data) and NASA. Flight 15 lifted off from Pad 2 at Starbase, Texas, at 22:47:36 UTC on Friday 13 November 2026 (4:47 p.m. CST). Ship 42 was caught by the Pad 2 tower arms on Saturday 14 November at about 3:20 p.m. CST (21:20 UTC; SpaceX's timeline gives T+22:32:34). Aerospace America gives 3:29 p.m. CT and Space.com about 4:18 p.m. EST; we follow SpaceX's timeline and the majority of reports. Orbit: SpaceX said about 275 km (about 170 miles); AP and EarthSky say about 165 miles, Nature World News 171 to 173 miles. Booster 22: SpaceX said the boostback burn ended early on a low fuel mass alarm, the booster's guidance system triggered an automated abort and diverted it offshore, and its flight termination system triggered as it hovered over the Gulf. SpaceX's posts call this a splashdown; Nature World News, Spaceflight Now and AP report that it was destroyed just before reaching the water. SpaceX first said guidance (GNC) triggered the abort, then clarified that a GNC problem was not the cause; Elon Musk blamed slight underperformance of the engines. The root cause was still under investigation as of 29 November 2026. 'First' claim: the Space Shuttle orbiter also returned from orbit (it landed on a runway), so we say this was the first time an upper stage came back from orbit and was caught by a tower at its launch site. Tile count: about 18,000 hexagonal tiles is the figure reported for this flight by Aerospace America and by Tim Dodd (via TIKR); SpaceX has not published its own count for the V3 ship, and Wikipedia gives the same number for an earlier version. Catch pins: their role comes from Ars Technica as cited by KeepTrack (two nubs about a foot long were the only contact points) and from NASASpaceflight's description of the Pad 2 arms; we do not state their number or size. Musk's pre-launch odds of 'at least 50 or 60 percent' were given at the All-In Summit in September 2026. Real images: NOAA GOES-19 data (our own render), NASA photos and video (public domain); the Space Shuttle tiles are shown as an analogy, not as Starship hardware. 3D scenes are reconstructions.",
+  "checker": {
+    "by": "Agente 4 (checador)",
+    "date": "2026-11-29",
+    "rounds": 2,
+    "note": "Correções mínimas aplicadas pelo checador por delegação do editor (29/11). approve NÃO rodado."
+  },
+  "editor_review": {
+    "by": "Shi (aprovou a troca da fala do hook8 em 29/11 14:13 BRT)",
+    "date": "2026-11-29",
+    "hash": "2311ab875f6f"
+  }
+}
