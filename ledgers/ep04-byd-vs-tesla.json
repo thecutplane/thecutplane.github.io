@@ -1,0 +1,2230 @@
+{
+  "episode": "EP04 BYD vs Tesla: Two Opposite Ways to Build an Electric Car | How It Works",
+  "slug": "ep04-byd-vs-tesla",
+  "notes": "Sales are compared battery-electric (BEV) to battery-electric: BYD passenger BEV sales vs Tesla total deliveries (Tesla sells only BEVs). BYD's 2025 total of 4.6 million vehicles includes about 2.29 million plug-in hybrids, which are not counted here. The 'about 170 Blade cells' figure is the 82.5 kWh pack used in the BYD Seal and Sealion 7 (172 cells in series per EV Database and an FEV teardown); first-generation Blade packs such as the BYD Han held roughly 100 to 120 cells. The 828-cell count is Tesla's structural 4680 pack (Model Y, Austin, 2022); most Model Ys use other packs (2170 NMC cells or LFP prismatic cells). RWTH Aachen's figures are for single cells (Cell Reports Physical Science, 2025); pack-level figures differ. The nail-penetration results are BYD's own test (2020) and the hot cell was a generic 'ternary' (NMC) cell, not a Tesla cell. UBS's 75% in-house figure for the BYD Seal is reported by Asia Economy and Hibridos y Electricos, quoting UBS analysts; UBS's public page gives only the ~25% cost advantage. Giga Press clamping force is given by sources as 5,500 to 6,200 tonnes depending on the machine; we say 'about 6,000'. Yangwang U8L parts count (251 to 119) is BYD's figure; one outlet (ArenaEV) printed 199, others 119. Wang Chuanfu's birth year is given as 1965 or 1966 depending on the source, so we do not state his exact age in 1995. Reports that some Berlin-built Model Ys use BYD Blade cells were never confirmed by Tesla or BYD.",
+  "sources": [
+    {
+      "id": "BYD-HKEX-25",
+      "title": "BYD Company: Production and sales volume announcement, December 2025 (HKEX filing, PDF mirror)",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202601011812768916_1.pdf",
+      "kind": "primary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "TSLA-Q4-25",
+      "title": "Tesla Fourth Quarter 2025 Production, Deliveries & Deployments",
+      "url": "https://ir.tesla.com/press-release/tesla-fourth-quarter-2025-production-deliveries-deployments",
+      "kind": "primary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "TSLA-Q4-24",
+      "title": "Tesla Fourth Quarter 2024 Production, Deliveries & Deployments",
+      "url": "https://ir.tesla.com/press-release/tesla-fourth-quarter-2024-production-deliveries-and-deployments",
+      "kind": "primary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "TSLA-10K25",
+      "title": "Tesla, Inc. Form 10-K for fiscal year 2025",
+      "url": "https://ir.tesla.com/_flysystem/s3/sec/000162828026003952/tsla-20251231-gen.pdf",
+      "kind": "primary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "TSLA-Q1-26",
+      "title": "Tesla Q1 2026 Update (shareholder deck)",
+      "url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q1-2026-Update.pdf",
+      "kind": "primary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "EK-2025",
+      "title": "BYD crushes Tesla in all-electric sales for 2025, secures global BEV crown",
+      "url": "https://electrek.co/2026/01/02/byd-crushes-tesla-all-electric-sales-for-2025-secures-global-bev-crown/",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "PT-2025",
+      "title": "BYD still China's best-selling carmaker, shifts 4,602,436 vehicles globally in 2025",
+      "url": "https://paultan.org/2026/01/07/byd-still-chinas-best-selling-carmaker-shifts-4602436-vehicles-globally-in-2025-exports-up-151/",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "CNEV-Q4-23",
+      "title": "BYD beats Tesla in quarterly BEV sales (Q4 2023)",
+      "url": "https://cdn.cnevpost.com/2024/01/02/byd-beats-tesla-quarterly-bev-sales",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "CNEV-Q3-26",
+      "title": "Tesla Q3 deliveries vs BYD BEV sales (Q3 2026)",
+      "url": "https://cnevpost.com/2026/10/02/tesla-q3-delivery-byd-bev-sales/",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "EK-Q3-26",
+      "title": "Tesla Q3 2026 deliveries",
+      "url": "https://electrek.co/2026/10/02/tesla-q3-2026-deliveries/",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "AV24-2025",
+      "title": "The world's best-selling new BEVs and PHEVs of 2025 (EV Volumes data)",
+      "url": "https://autovista24.autovistagroup.com/?p=56422",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "CT-2025",
+      "title": "20 Best Selling EV Models in the World in 2025",
+      "url": "https://cleantechnica.com/2026/02/03/20-best-selling-ev-models-in-the-world-in-december-tesla-makes-an-increasingly-rare-1-2-win/",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "NBC-F2M",
+      "title": "Model Y no longer the world's bestselling vehicle (Focus2Move data)",
+      "url": "https://www.notebookcheck.net/Model-Y-no-longer-the-world-s-bestselling-vehicle-as-Tesla-gets-dethroned-by-Toyota-and-BYD-notches-largest-gain.932061.0.html",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "RWTH-PR",
+      "title": "Contrasting a BYD Blade prismatic cell and Tesla 4680 cylindrical cell (press release; Cell Reports Physical Science, DOI 10.1016/j.xcrp.2025.102453)",
+      "url": "https://www.eurekalert.org/news-releases/1075260",
+      "kind": "primary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "ELV-RWTH",
+      "title": "PEM researchers analyse BYD and Tesla batteries",
+      "url": "https://www.electrive.com/2025/03/07/pem-researchers-analyse-byd-and-tesla-batteries",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "JES-4680",
+      "title": "Lithium-Ion Cells in Automotive Applications: Tesla 4680 Cylindrical Cell Teardown and Characterization (J. Electrochem. Soc. 170, 120536)",
+      "url": "https://iopscience.iop.org/article/10.1149/1945-7111/ad14d0/meta",
+      "kind": "primary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "WIKI-BLADE",
+      "title": "Blade battery (Wikipedia, para achar fontes)",
+      "url": "https://en.wikipedia.org/wiki/Blade_battery",
+      "kind": "reference",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "BD-BLADE",
+      "title": "Blade Cells",
+      "url": "https://www.batterydesign.net/battery-cell/formats/prismatic-cells/blade-cells/",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "BYD-PR-2020",
+      "title": "BYD's New Blade Battery Set to Redefine EV Safety Standards (press release)",
+      "url": "https://www.theautochannel.com/news/2020/03/29/806424-byd-s-new-blade-battery-set-to-redefine-ev-safety.html",
+      "kind": "primary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "BYD-CTB",
+      "title": "BYD Cell to Body (CTB)",
+      "url": "https://www.byd.com/br/tecnologia-byd-cell-to-body",
+      "kind": "primary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "BYD-SEP",
+      "title": "BYD Unveils Super e-Platform with Megawatt Flash Charging",
+      "url": "https://www.byd.com/us/news-list/BYD-Unveils-Super-e-Platform-Megawatt-Flash-Charging-Electric-Vehicles-Matching-Refueling-Speeds.html",
+      "kind": "primary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "ELV-BLADE2",
+      "title": "10-97% in nine minutes: BYD presents second generation of Blade Battery",
+      "url": "https://www.electrive.com/2026/03/05/10-97-in-nine-minutes-byd-presents-second-generation-of-blade-battery/",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "CNC-BLADE2",
+      "title": "BYD Blade 2.0 breakdown: short blade 8C flash vs long blade 210 Wh/kg",
+      "url": "https://carnewschina.com/2026/03/10/byd-blade-2-0-breakdown-short-blade-8c-flash-vs-long-blade-210-wh-kg/",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "ELV-4680",
+      "title": "U-turn: Tesla reinstalls its own 4680 cells in the Model Y",
+      "url": "https://www.electrive.com/2026/01/29/u-turn-tesla-reinstalls-its-own-4680-cells-in-the-model-y",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "EK-BD2020",
+      "title": "Tesla 4680 battery cell: bigger, more power and energy",
+      "url": "https://electrek.co/2020/09/22/tesla-4680-battery-cell-bigger-power-energy/",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "TC-BD2020",
+      "title": "Tesla introduces its tabless battery design",
+      "url": "https://techcrunch.com/2020/09/22/tesla-introduces-its-tabless-battery-design-on-the-road-to-10-terawatt-hours-of-production",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "BD-MY4680",
+      "title": "2022 Tesla Model Y 4680",
+      "url": "https://www.batterydesign.net/2022-tesla-model-y-4680/",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "BD-M3LFP",
+      "title": "Tesla LFP Model 3",
+      "url": "https://www.batterydesign.net/tesla-lfp-model-3/",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "DN-370",
+      "title": "Tesla's switch to Giga Press die castings eliminates 370 parts",
+      "url": "https://www.designnews.com/automotive-engineering/tesla-s-switch-to-giga-press-die-castings-for-model-3-eliminates-370-parts",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "EK-GP21",
+      "title": "Tesla video: Giga Press in action producing giant single-piece rear body",
+      "url": "https://electrek.co/2021/02/04/tesla-video-giga-press-in-action-producing-giant-single-piece-rear-body/",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "WIKI-GP",
+      "title": "Giga Press (Wikipedia, para achar fontes)",
+      "url": "https://en.wikipedia.org/wiki/Giga_Press",
+      "kind": "reference",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "CT-TOY",
+      "title": "Tesla trying to make real cars with unibody casting like toy cars are made",
+      "url": "https://cleantechnica.com/2021/01/26/tesla-trying-to-make-real-cars-with-unibody-casting-like-toy-cars-are-made/",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "CNBC-GC",
+      "title": "Tesla retreats from next-generation gigacasting manufacturing process (Reuters)",
+      "url": "https://www.cnbc.com/2024/05/01/tesla-retreats-from-next-generation-gigacasting-manufacturing-process.html",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "TC-ID23",
+      "title": "Everything Elon Musk and execs shared and skipped at Tesla Investor Day",
+      "url": "https://techcrunch.com/2023/03/01/everything-elon-musk-and-execs-shared-and-skipped-at-tesla-investor-day/",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "EK-CYB",
+      "title": "Tesla Cybercab production starts",
+      "url": "https://electrek.co/2026/04/23/tesla-cybercab-production-starts-no-nhtsa-2500-vehicle-cap/",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "EK-U8L",
+      "title": "BYD says its cast aluminum frame is lighter, tougher and safer than steel",
+      "url": "https://electrek.co/2026/06/02/byd-says-its-cast-aluminum-frame-is-lighter-tougher-and-safer-than-steel/",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "WIKI-FD",
+      "title": "BYD Company / FinDreams (Wikipedia, para achar fontes)",
+      "url": "https://en.wikipedia.org/wiki/FinDreams",
+      "kind": "reference",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "ASIAE-UBS",
+      "title": "UBS: Disassembling BYD Seal... 75% of parts self-produced",
+      "url": "https://view.asiae.co.kr/en/article/2023090608455041312",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "UBS-TD",
+      "title": "Will Chinese electric vehicles (EVs) win globally? (BYD Seal teardown)",
+      "url": "https://www.ubs.com/global/en/investment-bank/in-focus/2023/byd-teardown.html",
+      "kind": "primary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "HYE-UBS",
+      "title": "La estrategia de BYD para fabricar coches eléctricos baratos: integración total",
+      "url": "https://www.hibridosyelectricos.com/coches/en-japon-estan-preocupados-por-competitivo-precio-coches-electricos-chinos-han-desmontado-descubrir-esto_81646_102.html",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "FORT-SLEEP",
+      "title": "Elon Musk is sleeping at the Tesla factory again",
+      "url": "https://fortune.com/2018/04/03/elon-musk-sleeping-tesla-factory/",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "FORT-AUTO",
+      "title": "Elon Musk: robots, humans and Model 3",
+      "url": "https://fortune.com/2018/04/13/tesla-elon-musk-robot-human-model-3/",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "TC-TENT",
+      "title": "Tesla built 20% of last week's Model 3s in its new tent",
+      "url": "https://techcrunch.com/2018/07/02/elon-musk-model-3-tent-tesla/amp/",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "GW-MUSK",
+      "title": "Full memo: Tesla's Elon Musk responds in great detail to fiery Model S accident",
+      "url": "https://www.geekwire.com/2013/full-memo-teslas-elon-musk-responds-great-detail-fiery-model-accident-seattle-area-roadway/",
+      "kind": "primary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "CSM-KENT",
+      "title": "Tesla stock drops after Model S catches fire",
+      "url": "https://www.csmonitor.com/Environment/2013/1003/Tesla-stock-drops-after-Model-S-catches-fire",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "MITTR-2013",
+      "title": "What the Tesla battery fire means for electric vehicles",
+      "url": "https://www.technologyreview.com/2013/10/03/112902/what-the-tesla-battery-fire-means-for-electric-vehicles/",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "IEV-TI",
+      "title": "Tesla Model S gets titanium underbody shield and aluminum deflectors (Musk blog text)",
+      "url": "https://insideevs.com/news/321416/tesla-model-s-gets-titanium-underbody-shield-and-aluminum-deflectors-breaking-videos/",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "EK-NHTSA",
+      "title": "NHTSA closes Tesla fire investigation after titanium shield offered",
+      "url": "https://electrek.co/2014/03/28/nhtsa-closes-tesla-fire-investigation-after-titanium-shield-offered/",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "WIKI-WCF",
+      "title": "Wang Chuanfu (Wikipedia, para achar fontes)",
+      "url": "https://en.wikipedia.org/wiki/Wang_Chuanfu",
+      "kind": "reference",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "CNC-HIST",
+      "title": "The Big Read: History of BYD",
+      "url": "https://carnewschina.com/2021/08/01/the-big-read-history-of-byd/",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "CKGSB",
+      "title": "How China's BYD grew into an EV business giant",
+      "url": "https://english.ckgsb.edu.cn/knowledge/professor_analysis/how-china-byd-grew-into-an-ev-business-giant/",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "EK-BERLIN22",
+      "title": "Tesla Model Y with BYD Blade batteries at Gigafactory Berlin (report)",
+      "url": "https://electrek.co/2022/08/11/tesla-model-y-byd-blade-batteries-gigafactory-berlin/",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "EK-BERLIN23",
+      "title": "Tesla Model Y with BYD batteries charges faster",
+      "url": "https://electrek.co/2023/05/22/tesla-model-y-byd-batteries-charges-faster/",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "IEV-BERLIN",
+      "title": "Tesla Model Y batteries: BYD versus CATL",
+      "url": "https://insideevs.com/news/668659/tesla-model-y-batteries-byd-versus-catl/",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "M1-SL7",
+      "title": "BYD Sealion 7 vs Tesla Model Y Juniper - so equal and so different",
+      "url": "https://www.motor1.com/news/750127/byd-sealion-versus-tesla-model-y-2025-comparison/",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "BYD-SL7",
+      "title": "BYD introduces sporty BYD SEALION 7 to European market",
+      "url": "https://www.byd.com/eu/news-list/byd-introduces-sporty-byd-sealion-7-to-european-market.html",
+      "kind": "primary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "CX-MY",
+      "title": "2025 Tesla Model Y motor and battery specs detailed",
+      "url": "https://www.carexpert.com.au/car-news/2025-tesla-model-y-motor-and-battery-specs-detailed",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "IEV-MYSTD",
+      "title": "2026 Tesla Model Y Standard",
+      "url": "https://insideevs.com/news/774980/2026-tesla-model-y-standard-affordable-ev/",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "CNEV-SEAGULL",
+      "title": "BYD officially launches Seagull",
+      "url": "https://cdn.cnevpost.com/2023/04/26/byd-officially-launches-seagull",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "TSLA-Q3-26",
+      "title": "Tesla Third Quarter 2026 Production, Deliveries & Deployments",
+      "url": "https://ir.tesla.com/press-release/tesla-third-quarter-2026-production-deliveries-and-deployments",
+      "kind": "primary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "SEC-Q3-26",
+      "title": "Tesla, Inc. Form 8-K Exhibit 99.1: Q3 2026 production and deliveries (SEC)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026064366/exhibit991111111.htm",
+      "kind": "primary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "CT-BYD-JUL26",
+      "title": "BYD BEV Sales Rise 31% in July (2026)",
+      "url": "https://cleantechnica.com/2026/08/04/byd-bev-sales-rise-31-in-july/",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "ELV-BYD-SEP26",
+      "title": "September was BYD's strongest month of the year so far (2026)",
+      "url": "https://www.electrive.com/2026/10/02/september-was-byds-strongest-month-of-the-year-so-far/",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "CNEV-BYD-SEP26",
+      "title": "BYD Monthly NEV Sales 2024-2026 (September 2026)",
+      "url": "https://cnevpost.com/2026/10/01/byd-sept-2026-sales/",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "EVDB-SL7",
+      "title": "BYD SEALION 7 82.5 kWh RWD Comfort (specifications)",
+      "url": "https://ev-database.org/car/3070/BYD-SEALION-7-825-kWh-RWD-Comfort",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "EVDB-SEAL",
+      "title": "BYD SEAL 82.5 kWh AWD Excellence (specifications)",
+      "url": "https://ev-database.org/car/2002/BYD-SEAL-825-kWh-AWD-Excellence",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "EVDB-MY",
+      "title": "Tesla Model Y Long Range RWD (specifications)",
+      "url": "https://ev-database.org/car/3120/Tesla-Model-Y-Long-Range-RWD",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "MKL-SEAL",
+      "title": "FEV teardown: BYD Seal EV 2023MY EU (MarkLines)",
+      "url": "https://www.marklines.com/en/teardown/fev-byd-seal_ev_2023my_eu",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "WIKI-SL7",
+      "title": "BYD Sealion 7 (Wikipedia, to find sources)",
+      "url": "https://en.wikipedia.org/wiki/BYD_Sealion_7",
+      "kind": "reference",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "IEV-SEATS",
+      "title": "Watch Tesla Model Y 4680 Structural Pack Get Removed With Seats Attached",
+      "url": "https://insideevs.com/news/596439/tesla-modely-4680-structural-pack-out/",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "IEV-BLADE",
+      "title": "BYD Blade Battery (launch report)",
+      "url": "https://insideevs.com/news/406839/byd-blade-battery/",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "IEV-TOY",
+      "title": "Tesla making real cars like Matchbox cars",
+      "url": "https://insideevs.com/news/482191/tesla-making-real-cars-like-matchbox-cars/",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "TO-TOY",
+      "title": "Tesla is trying to make real cars with unibody casting just like toy cars are made, says Musk",
+      "url": "https://www.teslaoracle.com/2021/01/18/tesla-unibody-casting-like-toy-cars-musk/",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "FOUNDRY-GP",
+      "title": "World's largest diecasting machine starts at Tesla",
+      "url": "https://www.foundrymag.com/molds-cores/article/21140336/worlds-largest-diecasting-machine-starts-tesla",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "IEV-IDRA",
+      "title": "Tesla Model Y casting machine from IDRA Group",
+      "url": "https://insideevs.com/news/427179/tesla-model-y-casting-machine-idra-group/",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "CNC-U8L",
+      "title": "BYD's Yangwang U8L frame passes 12-ton lift test and is 56kg lighter",
+      "url": "https://carnewschina.com/2026/06/01/byds-new-yangwang-u8l-frame-passes-brutal-12-ton-lift-test-and-is-56kg-lighter/",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "ALC-U8L",
+      "title": "BYD says new aluminium frame cuts weight and improves strength in Yangwang U8L",
+      "url": "https://www.alcircle.com/news/byd-says-new-aluminium-frame-cuts-weight-and-improves-strength-in-yangwang-u8l-118731",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "SPACE-MUSK",
+      "title": "Elon Musk Says 'Humans Are Underrated'",
+      "url": "https://www.space.com/40367-elon-musk-humans-underrated.html",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "CBS-MUSK",
+      "title": "How And Why Elon Musk Replaced Robots With People",
+      "url": "https://www.cbsnews.com/amp/losangeles/news/how-and-why-elon-musk-replaced-robots-with-people",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "SG-MUSK",
+      "title": "Elon Musk is back in charge of Tesla Model 3 production 'hell'",
+      "url": "https://www.slashgear.com/elon-musk-is-back-in-charge-of-tesla-model-3-production-hell-02525708",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "ENG-5031",
+      "title": "Tesla made 5,031 Model 3s in a week",
+      "url": "https://www.engadget.com/2018-07-02-tesla-made-5-031-model-3s-in-a-week.html",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "IC-WANG",
+      "title": "Wang Chuanfu: A Name Everyone in the West Should Know (Interconnect, Kevin Xu)",
+      "url": "https://interconnect.substack.com/p/wang-chuanfu-a-name-everyone-in-the",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "GN-WANG",
+      "title": "Wang Chuanfu: meet the Elon Musk of China (Gulf News)",
+      "url": "https://gulfnews.com/amp/story/special-reports%2Fwang-chuanfu-meet-the-elon-musk-of-china-from-peasants-son-to-billionaire-disruptor-1.1680534947799",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "TC-MYSTD",
+      "title": "Tesla reveals slightly cheaper Standard versions of the Model 3 and Model Y",
+      "url": "https://techcrunch.com/2025/10/07/tesla-reveals-slightly-cheaper-standard-versions-of-the-model-3-and-model-y",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "EK-Q4-23",
+      "title": "BYD overtakes Tesla in battery-electric vehicle volume (Q4 2023)",
+      "url": "https://electrek.co/2024/01/02/byd-overtakes-tesla-battery-electric-vehicle-volume/",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "KBB-GC",
+      "title": "Tesla reportedly backs away from gigacasting plans (Reuters report)",
+      "url": "https://www.kbb.com/car-news/tesla-reportedly-backs-away-from-gigacasting-plans",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "DRIVE-TENT",
+      "title": "Tesla just barely achieved its Model 3 production goal in Q2",
+      "url": "https://www.thedrive.com/tech/21897/tesla-just-barely-achieved-its-model-3-production-goal-in-q2",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    },
+    {
+      "id": "EVV-2025",
+      "title": "EV Volumes: best-selling BEVs of 2025",
+      "url": "https://ev-volumes.com/?p=15989",
+      "kind": "secondary",
+      "opened": "2026-12-05"
+    }
+  ],
+  "claims": [
+    {
+      "id": "hook:e2e781fb",
+      "seg": "hook",
+      "text": "Two electric SUVs.",
+      "status": "verified",
+      "sources": [
+        "M1-SL7",
+        "EVDB-SL7"
+      ],
+      "note": "Model Y e Sealion 7 são SUVs elétricos médios (Motor1: 'direct competitor... in terms of size'). Comprimento 4,79 m x 4,83 m: M1-SL7 + EV Database (4790 / 4830 mm)."
+    },
+    {
+      "id": "hook:7eb3efec",
+      "seg": "hook",
+      "text": "Almost the same size.",
+      "status": "verified",
+      "sources": [
+        "M1-SL7",
+        "EVDB-MY",
+        "EVDB-SL7"
+      ],
+      "note": "4,79 x 1,92 x 1,62 m (Model Y) vs 4,83 x 1,93 x 1,62 m (Sealion 7) [M1-SL7]; EV Database: 4790 e 4830 mm."
+    },
+    {
+      "id": "hook2:eec02710",
+      "seg": "hook2",
+      "text": "Under the floor of one: eight hundred and twenty-eight small cylinders.",
+      "status": "verified",
+      "sources": [
+        "JES-4680",
+        "BD-MY4680"
+      ],
+      "note": "828 células no pack estrutural 4680 do Model Y (2022): paper TU Munich (JES, 'According to the supplier, there are 828 cells', IDs xxx/828) + Battery Design (92s9p = 828). Ressalva: só o Model Y com pack estrutural 4680; a maioria usa outros packs (ver bat1/tw2)."
+    },
+    {
+      "id": "hook2:b1711904",
+      "seg": "hook2",
+      "text": "Under the other: about a hundred blades, each almost a meter long.",
+      "status": "removed",
+      "sources": [],
+      "note": "[no longer in script]"
+    },
+    {
+      "id": "hook3:1ad1b44c",
+      "seg": "hook3",
+      "text": "One is built by Tesla.",
+      "status": "verified",
+      "sources": [
+        "M1-SL7",
+        "BYD-SL7"
+      ],
+      "note": "Model Y = Tesla; Sealion 7 = BYD."
+    },
+    {
+      "id": "hook3:8f3598ca",
+      "seg": "hook3",
+      "text": "The other, by BYD.",
+      "status": "verified",
+      "sources": [
+        "BYD-SL7"
+      ],
+      "note": ""
+    },
+    {
+      "id": "hook4:47f8f9f1",
+      "seg": "hook4",
+      "text": "In 2024, Tesla sold more fully electric cars.",
+      "status": "verified",
+      "sources": [
+        "TSLA-Q4-24",
+        "BYD-HKEX-25"
+      ],
+      "note": "2024: Tesla 1.789.226 entregas (release oficial) x BYD 1.764.992 BEV de passeio (anúncio BYD à bolsa HKEX)."
+    },
+    {
+      "id": "hook4:08f1b9fb",
+      "seg": "hook4",
+      "text": "By about twenty-four thousand.",
+      "status": "verified",
+      "sources": [
+        "TSLA-Q4-24",
+        "BYD-HKEX-25"
+      ],
+      "note": "1.789.226 − 1.764.992 = 24.234."
+    },
+    {
+      "id": "hook5:f18fdbee",
+      "seg": "hook5",
+      "text": "In 2025, BYD was ahead.",
+      "status": "verified",
+      "sources": [
+        "BYD-HKEX-25",
+        "TSLA-Q4-25",
+        "EK-2025"
+      ],
+      "note": "2025: BYD 2.256.714 BEV x Tesla 1.636.129."
+    },
+    {
+      "id": "hook5:216998f1",
+      "seg": "hook5",
+      "text": "By about six hundred and twenty thousand.",
+      "status": "verified",
+      "sources": [
+        "BYD-HKEX-25",
+        "TSLA-Q4-25"
+      ],
+      "note": "2.256.714 − 1.636.129 = 620.585. Electrek dá 2.254.714 para a BYD; vale o anúncio oficial."
+    },
+    {
+      "id": "hook6:e31c112a",
+      "seg": "hook6",
+      "text": "Same job.",
+      "status": "framing",
+      "sources": [],
+      "note": "Frase retórica."
+    },
+    {
+      "id": "hook6:56500cf7",
+      "seg": "hook6",
+      "text": "Same size.",
+      "status": "framing",
+      "sources": [],
+      "note": "Repete o gancho (ver hook)."
+    },
+    {
+      "id": "hook6:8cfcf4a8",
+      "seg": "hook6",
+      "text": "So why do their insides look nothing alike?",
+      "status": "framing",
+      "sources": [],
+      "note": "Pergunta."
+    },
+    {
+      "id": "ctx1:b4f107e3",
+      "seg": "ctx1",
+      "text": "Start with the cars.",
+      "status": "framing",
+      "sources": [],
+      "note": ""
+    },
+    {
+      "id": "ctx1:0400f119",
+      "seg": "ctx1",
+      "text": "On one side, the Tesla Model Y.",
+      "status": "verified",
+      "sources": [
+        "M1-SL7",
+        "EVDB-MY"
+      ],
+      "note": ""
+    },
+    {
+      "id": "ctx2:47a0f18e",
+      "seg": "ctx2",
+      "text": "In 2025, it was the best-selling electric car on the planet.",
+      "status": "verified",
+      "sources": [
+        "AV24-2025",
+        "CT-2025",
+        "EVV-2025"
+      ],
+      "note": "EV Volumes via Autovista24: nº 1 dos BEV em 2025; CleanTechnica: Model Y campeão de 2025, 4º ano seguido. Dizer 'electric car', não 'car' (Corolla lidera geral)."
+    },
+    {
+      "id": "ctx2:ed20ab48",
+      "seg": "ctx2",
+      "text": "More than one million sold in a single year.",
+      "status": "verified",
+      "sources": [
+        "AV24-2025",
+        "EVV-2025"
+      ],
+      "note": "1.085.521 em 2025, único EV acima de 1 milhão (EV Volumes e Autovista24; a Tesla não divulga vendas por modelo)."
+    },
+    {
+      "id": "ctx2b:1def57d3",
+      "seg": "ctx2b",
+      "text": "In the US, the Model Y Standard starts at thirty-nine thousand nine hundred ninety dollars.",
+      "status": "removed",
+      "sources": [],
+      "note": "[no longer in script]"
+    },
+    {
+      "id": "ctx3:a7f93b50",
+      "seg": "ctx3",
+      "text": "On the other side, its direct rival, the BYD Sealion 7.",
+      "status": "verified",
+      "sources": [
+        "M1-SL7",
+        "BYD-SL7"
+      ],
+      "note": "Motor1: 'a direct competitor to Musk's SUV in terms of size and mechanics'."
+    },
+    {
+      "id": "ctx3:794a1863",
+      "seg": "ctx3",
+      "text": "Same kind of family SUV.",
+      "status": "framing",
+      "sources": [],
+      "note": ""
+    },
+    {
+      "id": "ctx3:761543bf",
+      "seg": "ctx3",
+      "text": "Almost the same length.",
+      "status": "verified",
+      "sources": [
+        "M1-SL7",
+        "EVDB-MY",
+        "EVDB-SL7"
+      ],
+      "note": "4,79 m x 4,83 m."
+    },
+    {
+      "id": "ctx4:6aa21b9f",
+      "seg": "ctx4",
+      "text": "But BYD doesn't win with one big hit.",
+      "status": "verified",
+      "sources": [
+        "AV24-2025",
+        "BYD-HKEX-25"
+      ],
+      "note": "Maior BEV da BYD (Seagull, 409.550) vende bem menos que o Model Y; BYD soma 2,26 mi BEV com vários modelos (Seagull, Yuan Up, Dolphin, Yuan Plus no top 10)."
+    },
+    {
+      "id": "ctx4:7c7b36b0",
+      "seg": "ctx4",
+      "text": "Its best-selling electric car is the small, low-cost Seagull.",
+      "status": "verified",
+      "sources": [
+        "AV24-2025",
+        "EVV-2025",
+        "CNEV-SEAGULL"
+      ],
+      "note": "Seagull = BEV mais vendido da BYD em 2025 (409.550, 5º no mundo; EV Volumes/Autovista24). Classe A0, lançado a partir de RMB 73.800 (CnEVPost)."
+    },
+    {
+      "id": "ctx4:400368ca",
+      "seg": "ctx4",
+      "text": "It wins with many models.",
+      "status": "framing",
+      "sources": [],
+      "note": "Síntese do ranking AV24 (4 BEVs BYD no top 10)."
+    },
+    {
+      "id": "ctx5:7b74d7ab",
+      "seg": "ctx5",
+      "text": "So Tesla sells the world's number one electric car.",
+      "status": "verified",
+      "sources": [
+        "AV24-2025",
+        "CT-2025"
+      ],
+      "note": ""
+    },
+    {
+      "id": "ctx5:5d60795b",
+      "seg": "ctx5",
+      "text": "BYD sells more electric cars in total.",
+      "status": "verified",
+      "sources": [
+        "BYD-HKEX-25",
+        "TSLA-Q4-25"
+      ],
+      "note": "BEV x BEV, 2025."
+    },
+    {
+      "id": "ctx5b:c2664c15",
+      "seg": "ctx5b",
+      "text": "BYD first beat Tesla in a single quarter at the end of 2023.",
+      "status": "verified",
+      "sources": [
+        "CNEV-Q4-23",
+        "EK-Q4-23"
+      ],
+      "note": "4T 2023: BYD 526.409 BEV x Tesla 484.507. Electrek: 'the first time that BYD sold more BEVs than Tesla in a single quarter'."
+    },
+    {
+      "id": "ctx5b:2fbd14a6",
+      "seg": "ctx5b",
+      "text": "Two years later, it won the whole year.",
+      "status": "verified",
+      "sources": [
+        "BYD-HKEX-25",
+        "TSLA-Q4-25"
+      ],
+      "note": "2025."
+    },
+    {
+      "id": "ctx6:15d7efeb",
+      "seg": "ctx6",
+      "text": "And the two companies started from opposite ends.",
+      "status": "framing",
+      "sources": [],
+      "note": "Enquadramento; os fatos estão em ctx7/ctx8."
+    },
+    {
+      "id": "ctx7:a2c42120",
+      "seg": "ctx7",
+      "text": "BYD started in 1995 as a battery company.",
+      "status": "verified",
+      "sources": [
+        "CNC-HIST",
+        "IC-WANG"
+      ],
+      "note": "CarNewsChina: 'In February 1995, he registered BYD as a manufacturer of rechargeable batteries.'"
+    },
+    {
+      "id": "ctx7:b6cf9e59",
+      "seg": "ctx7",
+      "text": "Cars came later.",
+      "status": "verified",
+      "sources": [
+        "CNC-HIST",
+        "IC-WANG"
+      ],
+      "note": "CarNewsChina: compra da Qinchuan Automobile em janeiro de 2003."
+    },
+    {
+      "id": "ctx8:97cda834",
+      "seg": "ctx8",
+      "text": "Tesla started with cars.",
+      "status": "framing",
+      "sources": [],
+      "note": "Enquadramento (Tesla nasceu como montadora; Roadster)."
+    },
+    {
+      "id": "ctx8:8f7f13b8",
+      "seg": "ctx8",
+      "text": "It still buys many of its cells from suppliers, like Panasonic and CATL.",
+      "status": "verified",
+      "sources": [
+        "TSLA-10K25"
+      ],
+      "note": "10-K 2025: 'we rely on suppliers such as Panasonic and ... CATL for these cells.'"
+    },
+    {
+      "id": "ctx9:ce2c9937",
+      "seg": "ctx9",
+      "text": "Two philosophies that started out opposite.",
+      "status": "framing",
+      "sources": [],
+      "note": "Enquadramento."
+    },
+    {
+      "id": "ctx9:4abcd346",
+      "seg": "ctx9",
+      "text": "To compare them fairly, we need the same view of both.",
+      "status": "framing",
+      "sources": [],
+      "note": ""
+    },
+    {
+      "id": "cut:78d96a11",
+      "seg": "cut",
+      "text": "Let's cut it open.",
+      "status": "framing",
+      "sources": [],
+      "note": "Bordão."
+    },
+    {
+      "id": "bat1:4b18fbcb",
+      "seg": "bat1",
+      "text": "Under the Model Y's floor, in Tesla's structural pack: eight hundred and twenty-eight cylinders, standing on end.",
+      "status": "verified",
+      "sources": [
+        "JES-4680",
+        "BD-MY4680"
+      ],
+      "note": "828 células (92s9p), em pé. Paper TU Munich + Battery Design."
+    },
+    {
+      "id": "bat2:c6879a75",
+      "seg": "bat2",
+      "text": "Each one is a 4680 cell.",
+      "status": "verified",
+      "sources": [
+        "JES-4680",
+        "ELV-RWTH"
+      ],
+      "note": ""
+    },
+    {
+      "id": "bat2:73578716",
+      "seg": "bat2",
+      "text": "Forty-six millimeters wide.",
+      "status": "verified",
+      "sources": [
+        "JES-4680",
+        "ELV-RWTH"
+      ],
+      "note": "46 mm de diâmetro."
+    },
+    {
+      "id": "bat2:3b143d88",
+      "seg": "bat2",
+      "text": "Eighty tall.",
+      "status": "verified",
+      "sources": [
+        "JES-4680",
+        "ELV-RWTH"
+      ],
+      "note": "80 mm (81 com o terminal, JES)."
+    },
+    {
+      "id": "bat2:b79786b9",
+      "seg": "bat2",
+      "text": "About three hundred and fifty-five grams.",
+      "status": "verified",
+      "sources": [
+        "JES-4680",
+        "ELV-RWTH"
+      ],
+      "note": "355 g (RWTH) / 355,9 g (TUM)."
+    },
+    {
+      "id": "bat3:4df4eefc",
+      "seg": "bat3",
+      "text": "Inside, long sheets of electrode are rolled up tight in a steel can.",
+      "status": "verified",
+      "sources": [
+        "JES-4680",
+        "BD-MY4680",
+        "ELV-RWTH"
+      ],
+      "note": "Enrolamento (jelly roll) sem mandril: JES. Caixa de aço: RWTH via electrive ('Steel') + Battery Design (aço niquelado)."
+    },
+    {
+      "id": "bat3:c5c1d3f1",
+      "seg": "bat3",
+      "text": "The chemistry is nickel-rich, called NMC.",
+      "status": "verified",
+      "sources": [
+        "JES-4680",
+        "ELV-RWTH"
+      ],
+      "note": "NMC811."
+    },
+    {
+      "id": "bat4:d5bedcea",
+      "seg": "bat4",
+      "text": "Now the BYD side.",
+      "status": "framing",
+      "sources": [],
+      "note": ""
+    },
+    {
+      "id": "bat4:128e64e6",
+      "seg": "bat4",
+      "text": "About a hundred Blade cells, lying side by side across the pack.",
+      "status": "removed",
+      "sources": [],
+      "note": "[no longer in script]"
+    },
+    {
+      "id": "bat5:1f0c6f58",
+      "seg": "bat5",
+      "text": "Each Blade is about ninety-six centimeters long, nine wide, and just fourteen millimeters thin.",
+      "status": "verified",
+      "sources": [
+        "ELV-RWTH",
+        "RWTH-PR"
+      ],
+      "note": "965 x 90 x 14 mm (RWTH, paper revisado). Wikipedia dá 960 x 90 x 13,5."
+    },
+    {
+      "id": "bat5:3bd09edc",
+      "seg": "bat5",
+      "text": "Two point seven kilograms.",
+      "status": "verified",
+      "sources": [
+        "ELV-RWTH",
+        "RWTH-PR"
+      ],
+      "note": "2.700 g."
+    },
+    {
+      "id": "bat6:7436229c",
+      "seg": "bat6",
+      "text": "Its chemistry is lithium iron phosphate, or LFP.",
+      "status": "verified",
+      "sources": [
+        "ELV-RWTH",
+        "BYD-SL7"
+      ],
+      "note": ""
+    },
+    {
+      "id": "bat6:904721f9",
+      "seg": "bat6",
+      "text": "No nickel.",
+      "status": "verified",
+      "sources": [
+        "ELV-RWTH",
+        "BYD-SL7"
+      ],
+      "note": "LFP = fosfato de ferro-lítio, sem níquel nem cobalto (RWTH: LFP; dossiê §3.4)."
+    },
+    {
+      "id": "bat6:2bd61720",
+      "seg": "bat6",
+      "text": "No cobalt.",
+      "status": "verified",
+      "sources": [
+        "ELV-RWTH",
+        "BYD-SL7"
+      ],
+      "note": "Idem."
+    },
+    {
+      "id": "bat7:1eef10ea",
+      "seg": "bat7",
+      "text": "So which one is better?",
+      "status": "framing",
+      "sources": [],
+      "note": "Pergunta; a resposta é dada com métricas (bat9-bat11)."
+    },
+    {
+      "id": "bat7:38a0457f",
+      "seg": "bat7",
+      "text": "It depends on what you measure.",
+      "status": "framing",
+      "sources": [],
+      "note": "Neutro."
+    },
+    {
+      "id": "bat8:b871b57f",
+      "seg": "bat8",
+      "text": "Researchers at RWTH Aachen University, in Germany, took both cells apart in the lab.",
+      "status": "verified",
+      "sources": [
+        "RWTH-PR",
+        "ELV-RWTH"
+      ],
+      "note": "Press release RWTH (EurekAlert): 'took one of each apart'; Cell Reports Physical Science, 6/3/2025."
+    },
+    {
+      "id": "bat9:151ae529",
+      "seg": "bat9",
+      "text": "Per kilogram, the Tesla cell stored about two hundred and forty-one watt-hours.",
+      "status": "verified",
+      "sources": [
+        "ELV-RWTH",
+        "RWTH-PR"
+      ],
+      "note": "241,01 Wh/kg (RWTH via electrive; paper revisado = primária). TUM mediu 232,5 Wh/kg em outra célula."
+    },
+    {
+      "id": "bat9:beade181",
+      "seg": "bat9",
+      "text": "The Blade, about one hundred and sixty.",
+      "status": "verified",
+      "sources": [
+        "ELV-RWTH",
+        "RWTH-PR"
+      ],
+      "note": "160 Wh/kg."
+    },
+    {
+      "id": "bat10:e05795e4",
+      "seg": "bat10",
+      "text": "But the Blade's materials cost about twenty-five euros per kilowatt-hour.",
+      "status": "verified",
+      "sources": [
+        "ELV-RWTH",
+        "RWTH-PR"
+      ],
+      "note": "Preços de material de agosto/2024."
+    },
+    {
+      "id": "bat10:ef1468ee",
+      "seg": "bat10",
+      "text": "The 4680's, over thirty-five.",
+      "status": "verified",
+      "sources": [
+        "ELV-RWTH",
+        "RWTH-PR"
+      ],
+      "note": ""
+    },
+    {
+      "id": "bat11:173a93f9",
+      "seg": "bat11",
+      "text": "More energy per kilo on one side.",
+      "status": "verified",
+      "sources": [
+        "ELV-RWTH",
+        "RWTH-PR"
+      ],
+      "note": "Comparação com métrica (Wh/kg)."
+    },
+    {
+      "id": "bat11:1b16a06b",
+      "seg": "bat11",
+      "text": "Cheaper materials on the other.",
+      "status": "verified",
+      "sources": [
+        "ELV-RWTH",
+        "RWTH-PR"
+      ],
+      "note": "Comparação com métrica (€/kWh de material)."
+    },
+    {
+      "id": "bat12:1d0dc3f7",
+      "seg": "bat12",
+      "text": "Then there's how the cells sit in the car.",
+      "status": "framing",
+      "sources": [],
+      "note": ""
+    },
+    {
+      "id": "bat12:e4bd4aa7",
+      "seg": "bat12",
+      "text": "A Blade is so long it can run across the whole pack and act like a beam.",
+      "status": "verified",
+      "sources": [
+        "IEV-BLADE",
+        "BD-BLADE"
+      ],
+      "note": "InsideEVs: células 'designed to become structural parts (beams) of the pack'; Battery Design: células atravessando o pack (1ª geração)."
+    },
+    {
+      "id": "bat13:3e8fb691",
+      "seg": "bat13",
+      "text": "So BYD skips the usual modules and puts the cells straight into the pack.",
+      "status": "verified",
+      "sources": [
+        "BD-BLADE",
+        "IEV-BLADE"
+      ],
+      "note": "'deletion of the module and move to cell to pack'."
+    },
+    {
+      "id": "bat13:bcf3fbb9",
+      "seg": "bat13",
+      "text": "BYD says that raises space use by over fifty percent, compared with older LFP packs.",
+      "status": "verified",
+      "sources": [
+        "BYD-PR-2020",
+        "IEV-BLADE"
+      ],
+      "note": "Alegação da BYD, dita como tal."
+    },
+    {
+      "id": "bat14:da9dc46a",
+      "seg": "bat14",
+      "text": "In the Sealion 7, BYD goes further.",
+      "status": "verified",
+      "sources": [
+        "BYD-SL7"
+      ],
+      "note": "Release BYD Europa: Sealion 7 com Cell-to-Body."
+    },
+    {
+      "id": "bat14:31f540d5",
+      "seg": "bat14",
+      "text": "The top of the battery is the floor of the cabin.",
+      "status": "verified",
+      "sources": [
+        "BYD-SL7"
+      ],
+      "note": "BYD: a tampa do pack funciona como piso do habitáculo."
+    },
+    {
+      "id": "bat14:5873c211",
+      "seg": "bat14",
+      "text": "Cell-to-body.",
+      "status": "verified",
+      "sources": [
+        "BYD-SL7"
+      ],
+      "note": ""
+    },
+    {
+      "id": "bat15:1ec42ae8",
+      "seg": "bat15",
+      "text": "Tesla's structural pack does something similar.",
+      "status": "verified",
+      "sources": [
+        "IEV-SEATS",
+        "BD-MY4680"
+      ],
+      "note": ""
+    },
+    {
+      "id": "bat15:58c4df09",
+      "seg": "bat15",
+      "text": "The front seats are mounted right on top of the battery.",
+      "status": "verified",
+      "sources": [
+        "IEV-SEATS",
+        "BD-MY4680"
+      ],
+      "note": "InsideEVs: 'the seats, center console and carpets/trims are attached to the new pack'; Battery Design: Munro pesou bateria + bancos como uma peça."
+    },
+    {
+      "id": "bat16:9c5d5bed",
+      "seg": "bat16",
+      "text": "Different cells.",
+      "status": "framing",
+      "sources": [],
+      "note": ""
+    },
+    {
+      "id": "bat16:bc7201e1",
+      "seg": "bat16",
+      "text": "Same idea.",
+      "status": "framing",
+      "sources": [],
+      "note": ""
+    },
+    {
+      "id": "bat16:a1841cdf",
+      "seg": "bat16",
+      "text": "The battery isn't just cargo anymore.",
+      "status": "framing",
+      "sources": [],
+      "note": ""
+    },
+    {
+      "id": "bat16:4511703a",
+      "seg": "bat16",
+      "text": "It's part of the structure.",
+      "status": "verified",
+      "sources": [
+        "IEV-SEATS",
+        "BYD-SL7"
+      ],
+      "note": ""
+    },
+    {
+      "id": "bat17:e34e620d",
+      "seg": "bat17",
+      "text": "BYD also made a famous safety claim, with a nail.",
+      "status": "verified",
+      "sources": [
+        "BYD-PR-2020",
+        "IEV-BLADE"
+      ],
+      "note": ""
+    },
+    {
+      "id": "bat17:34f453f9",
+      "seg": "bat17",
+      "text": "In BYD's own tests, a nail was driven through a Blade cell.",
+      "status": "verified",
+      "sources": [
+        "BYD-PR-2020",
+        "IEV-BLADE"
+      ],
+      "note": "Teste divulgado pela BYD (lançamento 29/3/2020)."
+    },
+    {
+      "id": "bat17:d8f46279",
+      "seg": "bat17",
+      "text": "No smoke.",
+      "status": "verified",
+      "sources": [
+        "BYD-PR-2020"
+      ],
+      "note": ""
+    },
+    {
+      "id": "bat17:8cb1dffa",
+      "seg": "bat17",
+      "text": "No fire.",
+      "status": "verified",
+      "sources": [
+        "BYD-PR-2020"
+      ],
+      "note": ""
+    },
+    {
+      "id": "bat17:d83f3672",
+      "seg": "bat17",
+      "text": "The surface stayed at thirty to sixty degrees Celsius.",
+      "status": "verified",
+      "sources": [
+        "BYD-PR-2020",
+        "IEV-BLADE"
+      ],
+      "note": "Número da BYD."
+    },
+    {
+      "id": "bat18:58fdf96a",
+      "seg": "bat18",
+      "text": "In the same test, a nickel-based NMC cell went past five hundred degrees.",
+      "status": "verified",
+      "sources": [
+        "BYD-PR-2020",
+        "IEV-BLADE"
+      ],
+      "note": "A BYD fala em bateria 'ternária' (NCM/NMC, à base de níquel) >500 °C."
+    },
+    {
+      "id": "bat18:e5055216",
+      "seg": "bat18",
+      "text": "That was a generic NMC cell, not a Tesla cell.",
+      "status": "verified",
+      "sources": [
+        "BYD-PR-2020"
+      ],
+      "note": "O release não identifica marca da célula ternária."
+    },
+    {
+      "id": "bat18:47795e86",
+      "seg": "bat18",
+      "text": "And it was BYD's test, not an independent one.",
+      "status": "verified",
+      "sources": [
+        "BYD-PR-2020"
+      ],
+      "note": ""
+    },
+    {
+      "id": "fab1:0e165208",
+      "seg": "fab1",
+      "text": "Now the body, and the factory that builds it.",
+      "status": "framing",
+      "sources": [],
+      "note": ""
+    },
+    {
+      "id": "fab2:ef4c8fb1",
+      "seg": "fab2",
+      "text": "In the Model Y, the rear of the body used to be seventy separate pieces, stamped and joined together.",
+      "status": "verified",
+      "sources": [
+        "EK-GP21",
+        "DN-370"
+      ],
+      "note": "Electrek: traseira do Model Y 'used to be made of 70 parts'; Design News: cada fundição substitui módulo de 70 peças estampadas e unidas."
+    },
+    {
+      "id": "fab3:93310de2",
+      "seg": "fab3",
+      "text": "Tesla replaced them with one single cast piece.",
+      "status": "verified",
+      "sources": [
+        "EK-GP21",
+        "DN-370"
+      ],
+      "note": ""
+    },
+    {
+      "id": "fab4:3c501443",
+      "seg": "fab4",
+      "text": "The machine is the Giga Press, built by IDRA in Italy.",
+      "status": "verified",
+      "sources": [
+        "EK-GP21",
+        "IEV-IDRA"
+      ],
+      "note": ""
+    },
+    {
+      "id": "fab4:55677c6d",
+      "seg": "fab4",
+      "text": "It holds the mold shut with about six thousand one hundred tonnes of force.",
+      "status": "removed",
+      "sources": [],
+      "note": "[no longer in script]"
+    },
+    {
+      "id": "fab5:f652d73a",
+      "seg": "fab5",
+      "text": "Molten metal is forced into a giant mold under high pressure.",
+      "status": "verified",
+      "sources": [
+        "DN-370",
+        "EK-GP21"
+      ],
+      "note": "Fundição sob alta pressão (HPDC)."
+    },
+    {
+      "id": "fab5:0363ea39",
+      "seg": "fab5",
+      "text": "And the rear of the car comes out as one part.",
+      "status": "verified",
+      "sources": [
+        "EK-GP21",
+        "DN-370"
+      ],
+      "note": ""
+    },
+    {
+      "id": "fab6:562c5ebd",
+      "seg": "fab6",
+      "text": "Elon Musk put it this way: we are literally trying to make full-size cars in the same way that toy cars are made.",
+      "status": "verified",
+      "sources": [
+        "CT-TOY",
+        "IEV-TOY",
+        "TO-TOY"
+      ],
+      "note": "Tuíte de 18/1/2021: 'With our giant casting machines, we are literally trying to make full-size cars in the same way that toy cars are made.' Trecho idêntico."
+    },
+    {
+      "id": "fab7:f5a05ac4",
+      "seg": "fab7",
+      "text": "BYD took the other road.",
+      "status": "framing",
+      "sources": [],
+      "note": ""
+    },
+    {
+      "id": "fab7:d6a985af",
+      "seg": "fab7",
+      "text": "Instead of one giant machine, it makes as much of the car as it can by itself.",
+      "status": "verified",
+      "sources": [
+        "UBS-TD",
+        "ASIAE-UBS"
+      ],
+      "note": "UBS: 'high vertical integration' (células, powertrain, eletrônica)."
+    },
+    {
+      "id": "fab7:38e0f1a3",
+      "seg": "fab7",
+      "text": "Its own battery cells.",
+      "status": "verified",
+      "sources": [
+        "BYD-HKEX-25",
+        "UBS-TD"
+      ],
+      "note": "BYD fabrica as células (285,6 GWh instalados em 2025; UBS cita battery cells in-house)."
+    },
+    {
+      "id": "fab7:a79d276c",
+      "seg": "fab7",
+      "text": "Its own chips.",
+      "status": "verified",
+      "sources": [
+        "BYD-SEP"
+      ],
+      "note": "BYD: 'has self-developed and mass-produced the next-generation automotive-grade SiC power chips'."
+    },
+    {
+      "id": "fab8:939d2498",
+      "seg": "fab8",
+      "text": "In 2025 alone, BYD installed about two hundred and eighty-five gigawatt-hours of batteries.",
+      "status": "verified",
+      "sources": [
+        "BYD-HKEX-25"
+      ],
+      "note": "285,634 GWh (anúncio BYD à bolsa)."
+    },
+    {
+      "id": "fab9:e16afb53",
+      "seg": "fab9",
+      "text": "When analysts at UBS took apart a BYD Seal in 2023, they estimated about seventy-five percent of its parts were made by BYD itself.",
+      "status": "verified",
+      "sources": [
+        "ASIAE-UBS",
+        "HYE-UBS",
+        "UBS-TD"
+      ],
+      "note": "75% via imprensa citando o UBS (analista Gong Min); a página pública do UBS confirma o teardown mas não o 75%. Dito como estimativa."
+    },
+    {
+      "id": "fab10:ba7ca747",
+      "seg": "fab10",
+      "text": "UBS also estimated a cost advantage of about twenty-five percent over legacy carmakers.",
+      "status": "verified",
+      "sources": [
+        "UBS-TD"
+      ],
+      "note": "'a sustainable ~25% cost advantage for BYD over legacy competitors'."
+    },
+    {
+      "id": "fab11:e0bd4cec",
+      "seg": "fab11",
+      "text": "Tesla: fewer parts, made by giant machines.",
+      "status": "framing",
+      "sources": [],
+      "note": "Síntese de fab2-fab6."
+    },
+    {
+      "id": "fab11:461f1089",
+      "seg": "fab11",
+      "text": "BYD: more of the parts, made at home.",
+      "status": "framing",
+      "sources": [],
+      "note": "Síntese de fab7-fab9."
+    },
+    {
+      "id": "case1:2a7a05a1",
+      "seg": "case1",
+      "text": "But behind both methods, there's a story about people.",
+      "status": "framing",
+      "sources": [],
+      "note": ""
+    },
+    {
+      "id": "case1:bc4b9803",
+      "seg": "case1",
+      "text": "Fremont, California.",
+      "status": "verified",
+      "sources": [
+        "TC-TENT",
+        "FORT-AUTO"
+      ],
+      "note": ""
+    },
+    {
+      "id": "case1:ee27045e",
+      "seg": "case1",
+      "text": "Spring 2018.",
+      "status": "verified",
+      "sources": [
+        "FORT-SLEEP",
+        "SG-MUSK"
+      ],
+      "note": "Abril de 2018."
+    },
+    {
+      "id": "case2:8125833a",
+      "seg": "case2",
+      "text": "Tesla is fighting to build its new Model 3 in big numbers.",
+      "status": "verified",
+      "sources": [
+        "FORT-SLEEP",
+        "SG-MUSK"
+      ],
+      "note": ""
+    },
+    {
+      "id": "case2:eabd2607",
+      "seg": "case2",
+      "text": "This stretch became known as production hell.",
+      "status": "verified",
+      "sources": [
+        "SG-MUSK",
+        "FORT-SLEEP"
+      ],
+      "note": "SlashGear: 'Tesla Model 3 production hell'."
+    },
+    {
+      "id": "case3:82b969f1",
+      "seg": "case3",
+      "text": "On April 2nd, Elon Musk posts: I'm back to sleeping at factory.",
+      "status": "verified",
+      "sources": [
+        "FORT-SLEEP",
+        "SG-MUSK"
+      ],
+      "note": "Tuíte de 2/4/2018, original: 'Right now, tho, better to divide & conquer, so I'm back to sleeping at factory. Car biz is hell …'. O roteiro cita o trecho final, palavras idênticas."
+    },
+    {
+      "id": "case3:232f1226",
+      "seg": "case3",
+      "text": "Car biz is hell.",
+      "status": "verified",
+      "sources": [
+        "FORT-SLEEP",
+        "SG-MUSK"
+      ],
+      "note": "Trecho literal do mesmo tuíte (no original termina com '…')."
+    },
+    {
+      "id": "case4:2da93516",
+      "seg": "case4",
+      "text": "The line had been built with a huge amount of automation.",
+      "status": "verified",
+      "sources": [
+        "FORT-AUTO",
+        "SPACE-MUSK"
+      ],
+      "note": ""
+    },
+    {
+      "id": "case4:0ea59bbe",
+      "seg": "case4",
+      "text": "Including what he later called a crazy complex network of conveyor belts.",
+      "status": "verified",
+      "sources": [
+        "FORT-AUTO",
+        "SPACE-MUSK"
+      ],
+      "note": "CBS This Morning, 13/4/2018: 'We had this crazy complex network of conveyor belts and it was not working, so we got rid of that whole thing.'"
+    },
+    {
+      "id": "case5:f53cd58f",
+      "seg": "case5",
+      "text": "Eleven days later, he says it in public: Yes, excessive automation at Tesla was a mistake.",
+      "status": "verified",
+      "sources": [
+        "FORT-AUTO",
+        "SPACE-MUSK",
+        "CBS-MUSK"
+      ],
+      "note": "Tuíte de 13/4/2018 (2/4 + 11 dias), resposta a Tim Higgins (WSJ). Texto literal confere: 'Yes, excessive automation at Tesla was a mistake. To be precise, my mistake. Humans are underrated.' (o corpo do texto da Fortune tem o erro 'Human'; o tuíte embutido diz 'Humans')."
+    },
+    {
+      "id": "case5:71fea4e4",
+      "seg": "case5",
+      "text": "To be precise, my mistake.",
+      "status": "verified",
+      "sources": [
+        "FORT-AUTO",
+        "SPACE-MUSK",
+        "CBS-MUSK"
+      ],
+      "note": "Literal."
+    },
+    {
+      "id": "case5:f8a4a454",
+      "seg": "case5",
+      "text": "Humans are underrated.",
+      "status": "verified",
+      "sources": [
+        "FORT-AUTO",
+        "SPACE-MUSK",
+        "CBS-MUSK"
+      ],
+      "note": "Literal."
+    },
+    {
+      "id": "case6:1b5f8189",
+      "seg": "case6",
+      "text": "So the team builds a new assembly line inside a tent, at the Fremont site.",
+      "status": "verified",
+      "sources": [
+        "TC-TENT",
+        "ENG-5031"
+      ],
+      "note": "Linha GA4 'located in a tent'."
+    },
+    {
+      "id": "case7:c34968c6",
+      "seg": "case7",
+      "text": "By the end of June, Tesla builds five thousand and thirty-one Model 3s in a single week.",
+      "status": "verified",
+      "sources": [
+        "TC-TENT",
+        "ENG-5031"
+      ],
+      "note": "'produced 5,031 Model 3s in seven days'."
+    },
+    {
+      "id": "case7:f3cfea82",
+      "seg": "case7",
+      "text": "About one in five came from the tent.",
+      "status": "verified",
+      "sources": [
+        "TC-TENT",
+        "DRIVE-TENT"
+      ],
+      "note": "~20% da semana final do 2º tri de 2018 saiu da linha GA4 na tenda."
+    },
+    {
+      "id": "case8:ecd3cc95",
+      "seg": "case8",
+      "text": "Now go back twenty-three years, to China.",
+      "status": "verified",
+      "sources": [
+        "CNC-HIST",
+        "IC-WANG"
+      ],
+      "note": "2018 − 1995 = 23."
+    },
+    {
+      "id": "case9:e7fd83c4",
+      "seg": "case9",
+      "text": "Nineteen ninety-five.",
+      "status": "verified",
+      "sources": [
+        "CNC-HIST",
+        "IC-WANG"
+      ],
+      "note": ""
+    },
+    {
+      "id": "case9:36c2d26f",
+      "seg": "case9",
+      "text": "A twenty-nine-year-old named Wang Chuanfu founds a battery company called BYD.",
+      "status": "removed",
+      "sources": [],
+      "note": "[no longer in script]"
+    },
+    {
+      "id": "case9:59e6b4c8",
+      "seg": "case9",
+      "text": "The money to start is a loan from his cousin.",
+      "status": "removed",
+      "sources": [],
+      "note": "[no longer in script]"
+    },
+    {
+      "id": "case10:c5ebe467",
+      "seg": "case10",
+      "text": "Automated battery lines were expensive.",
+      "status": "verified",
+      "sources": [
+        "CNC-HIST",
+        "IC-WANG"
+      ],
+      "note": ""
+    },
+    {
+      "id": "case10:c0179102",
+      "seg": "case10",
+      "text": "According to accounts of BYD's early years, he chose people instead: thousands of workers, doing by hand what machines did elsewhere.",
+      "status": "verified",
+      "sources": [
+        "CNC-HIST",
+        "IC-WANG"
+      ],
+      "note": "CarNewsChina: 'Instead of buying expensive equipment to automate production, he hires thousands of workers.' Interconnect (Kevin Xu): BYD 'hired very cheap human labor' porque não podia pagar as linhas automáticas japonesas."
+    },
+    {
+      "id": "case11:9f4d1a51",
+      "seg": "case11",
+      "text": "Two founders, twenty-three years apart.",
+      "status": "verified",
+      "sources": [
+        "CNC-HIST",
+        "FORT-AUTO"
+      ],
+      "note": "1995 x 2018."
+    },
+    {
+      "id": "case11:0b77b23a",
+      "seg": "case11",
+      "text": "One learned that too many machines could stall a factory.",
+      "status": "verified",
+      "sources": [
+        "FORT-AUTO",
+        "SPACE-MUSK"
+      ],
+      "note": ""
+    },
+    {
+      "id": "case11:0c42de04",
+      "seg": "case11",
+      "text": "The other built a company on people, because machines cost too much.",
+      "status": "verified",
+      "sources": [
+        "CNC-HIST",
+        "IC-WANG"
+      ],
+      "note": ""
+    },
+    {
+      "id": "case12:360c8140",
+      "seg": "case12",
+      "text": "Neither is the right way.",
+      "status": "framing",
+      "sources": [],
+      "note": "Neutro."
+    },
+    {
+      "id": "case12:66310575",
+      "seg": "case12",
+      "text": "Each was an answer to its own problem, in its own time.",
+      "status": "framing",
+      "sources": [],
+      "note": ""
+    },
+    {
+      "id": "race1:d28329a8",
+      "seg": "race1",
+      "text": "Back to the race.",
+      "status": "framing",
+      "sources": [],
+      "note": ""
+    },
+    {
+      "id": "race1:f30cdf22",
+      "seg": "race1",
+      "text": "In the third quarter of 2026, BYD sold about seven hundred sixty thousand fully electric cars.",
+      "status": "verified",
+      "sources": [
+        "CNEV-Q3-26",
+        "CT-BYD-JUL26",
+        "ELV-BYD-SEP26"
+      ],
+      "note": "762.478 BEV de passeio (CnEVPost) = jul 233.105 (CleanTechnica) + ago 256.230 + set 273.143 (electrive)."
+    },
+    {
+      "id": "race1:4d52d0ad",
+      "seg": "race1",
+      "text": "Tesla delivered about four hundred ninety thousand.",
+      "status": "verified",
+      "sources": [
+        "TSLA-Q3-26",
+        "SEC-Q3-26",
+        "CNEV-Q3-26"
+      ],
+      "note": "486.532 entregas, release oficial da Tesla (e 8-K na SEC)."
+    },
+    {
+      "id": "race2:cb17de36",
+      "seg": "race2",
+      "text": "BYD is also racing on charging.",
+      "status": "framing",
+      "sources": [],
+      "note": ""
+    },
+    {
+      "id": "race2:56e8240a",
+      "seg": "race2",
+      "text": "In 2025 it showed a system that charges at up to one thousand kilowatts.",
+      "status": "verified",
+      "sources": [
+        "BYD-SEP"
+      ],
+      "note": "Super e-Platform, 17/3/2025."
+    },
+    {
+      "id": "race2:4e1c6943",
+      "seg": "race2",
+      "text": "BYD says that adds four hundred kilometers in five minutes.",
+      "status": "verified",
+      "sources": [
+        "BYD-SEP"
+      ],
+      "note": "Alegação BYD (Han L)."
+    },
+    {
+      "id": "race3:2ca50f57",
+      "seg": "race3",
+      "text": "In 2026 it announced chargers of up to fifteen hundred kilowatts, with twenty thousand planned for the year.",
+      "status": "verified",
+      "sources": [
+        "ELV-BLADE2",
+        "CNC-BLADE2"
+      ],
+      "note": "5/3/2026 (Blade 2.0): FLASH chargers de até 1.500 kW; meta de 20.000 em 2026."
+    },
+    {
+      "id": "tw1:3b7a8b82",
+      "seg": "tw1",
+      "text": "And here's the twist.",
+      "status": "framing",
+      "sources": [],
+      "note": ""
+    },
+    {
+      "id": "tw1:e1dc11a9",
+      "seg": "tw1",
+      "text": "The two opposites are drifting toward each other.",
+      "status": "framing",
+      "sources": [],
+      "note": "Síntese de tw2-tw6."
+    },
+    {
+      "id": "tw2:da546959",
+      "seg": "tw2",
+      "text": "Some Teslas already use LFP cells.",
+      "status": "verified",
+      "sources": [
+        "BD-M3LFP",
+        "CX-MY"
+      ],
+      "note": "Model 3 LFP (106 células CATL) e Model Y RWD (62,5 kWh LFP)."
+    },
+    {
+      "id": "tw2:aac282f2",
+      "seg": "tw2",
+      "text": "Flat, rectangular ones, from the Chinese supplier CATL.",
+      "status": "verified",
+      "sources": [
+        "BD-M3LFP",
+        "TSLA-10K25"
+      ],
+      "note": "Células prismáticas CATL 161 Ah, 280 x 63 x 82 mm (Battery Design); CATL fornecedora na 10-K."
+    },
+    {
+      "id": "tw3:a419e573",
+      "seg": "tw3",
+      "text": "Some Model Ys built in Berlin reportedly use BYD's own Blade cells.",
+      "status": "verified",
+      "sources": [
+        "EK-BERLIN22",
+        "EK-BERLIN23",
+        "IEV-BERLIN"
+      ],
+      "note": "Só como relato: Electrek (2022, citando Sina; 2023, fórum TFF) e InsideEVs (2023, 'Rumor'). Mantido com 'reportedly'."
+    },
+    {
+      "id": "tw3:8f216c4c",
+      "seg": "tw3",
+      "text": "Neither company has confirmed it.",
+      "status": "verified",
+      "sources": [
+        "IEV-BERLIN",
+        "EK-BERLIN22"
+      ],
+      "note": "Nenhuma declaração oficial citada; nada encontrado nas buscas de 5/12/2026."
+    },
+    {
+      "id": "tw4:c4d546b7",
+      "seg": "tw4",
+      "text": "Tesla is also making more in-house.",
+      "status": "verified",
+      "sources": [
+        "TSLA-10K25",
+        "TSLA-Q1-26"
+      ],
+      "note": ""
+    },
+    {
+      "id": "tw4:829d981e",
+      "seg": "tw4",
+      "text": "Its own 4680 cells, built in Austin.",
+      "status": "verified",
+      "sources": [
+        "ELV-4680",
+        "TSLA-Q1-26"
+      ],
+      "note": "electrive cita o relatório da Tesla: 'dry-electrode for 4680 cells with both anode and cathode made in Austin'; deck Q1 2026: 'Texas 4680 40 GWh — Production'."
+    },
+    {
+      "id": "tw4:4f8742d6",
+      "seg": "tw4",
+      "text": "Its own lithium refinery in Texas, running since January 2026.",
+      "status": "verified",
+      "sources": [
+        "TSLA-10K25"
+      ],
+      "note": "10-K: 'our in-house lithium refinery in Texas, which began operations in January 2026'."
+    },
+    {
+      "id": "tw5:976264a4",
+      "seg": "tw5",
+      "text": "Meanwhile, BYD started casting big parts too.",
+      "status": "verified",
+      "sources": [
+        "CNC-U8L",
+        "ALC-U8L"
+      ],
+      "note": "Fundição de baixa pressão (diferente da Giga Press)."
+    },
+    {
+      "id": "tw5:6767bf50",
+      "seg": "tw5",
+      "text": "Its Yangwang U8L frame cut the number of components from two hundred fifty-one to one hundred nineteen.",
+      "status": "verified",
+      "sources": [
+        "CNC-U8L",
+        "ALC-U8L",
+        "EK-U8L"
+      ],
+      "note": "Número da BYD: 251 → 119 (CarNewsChina, AL Circle, Electrek). ArenaEV publicou 199 (provável erro)."
+    },
+    {
+      "id": "tw6:c880d1d8",
+      "seg": "tw6",
+      "text": "And Tesla stepped back from casting the whole underbody in one piece.",
+      "status": "verified",
+      "sources": [
+        "CNBC-GC",
+        "KBB-GC"
+      ],
+      "note": "Reportagem exclusiva da Reuters (mai/2024), via CNBC e Kelley Blue Book; a Tesla não confirmou oficialmente."
+    },
+    {
+      "id": "tw6:27dc9597",
+      "seg": "tw6",
+      "text": "It kept three big sections instead.",
+      "status": "verified",
+      "sources": [
+        "CNBC-GC",
+        "KBB-GC"
+      ],
+      "note": "Frente fundida, traseira fundida, meio com o pack."
+    },
+    {
+      "id": "tw7:790defc9",
+      "seg": "tw7",
+      "text": "They started opposite.",
+      "status": "framing",
+      "sources": [],
+      "note": ""
+    },
+    {
+      "id": "tw7:1176acbb",
+      "seg": "tw7",
+      "text": "Now they're meeting somewhere in the middle.",
+      "status": "framing",
+      "sources": [],
+      "note": ""
+    },
+    {
+      "id": "ask:a5392f3e",
+      "seg": "ask",
+      "text": "So, if you were building the next electric car, what goes under the floor?",
+      "status": "framing",
+      "sources": [],
+      "note": "Pergunta A/B."
+    },
+    {
+      "id": "ask:0ccbc246",
+      "seg": "ask",
+      "text": "A: small cylinders, more energy per kilo.",
+      "status": "verified",
+      "sources": [
+        "ELV-RWTH",
+        "RWTH-PR"
+      ],
+      "note": "Métrica: Wh/kg (RWTH)."
+    },
+    {
+      "id": "ask:d1dddcaa",
+      "seg": "ask",
+      "text": "Or B: long blades, cheaper materials.",
+      "status": "verified",
+      "sources": [
+        "ELV-RWTH",
+        "RWTH-PR"
+      ],
+      "note": "Métrica: €/kWh de material (RWTH)."
+    },
+    {
+      "id": "outro:5a31f94d",
+      "seg": "outro",
+      "text": "Everything has an inside.",
+      "status": "framing",
+      "sources": [],
+      "note": "Slogan."
+    },
+    {
+      "id": "outro:8399ac2b",
+      "seg": "outro",
+      "text": "This was Cutplane.",
+      "status": "framing",
+      "sources": [],
+      "note": "Assinatura do canal."
+    },
+    {
+      "id": "hook2:ce98b9e2",
+      "seg": "hook2",
+      "text": "Under the other: about a hundred and seventy blades, each almost a meter long.",
+      "status": "verified",
+      "sources": [
+        "EVDB-SL7",
+        "MKL-SEAL",
+        "RWTH-PR",
+        "ELV-RWTH"
+      ],
+      "note": "CORRIGIDO de 'about a hundred'. Pack 82,5 kWh do Sealion 7/Seal: 172 células Blade em série (EV Database Sealion 7 e Seal; teardown FEV via MarkLines: '172 blade cells are connected in series'). Comprimento ~96,5 cm (RWTH). 'Cerca de 100' vale para packs de 1ª geração (Han), não para o Sealion 7 (100 x ~0,43 kWh daria só ~43 kWh)."
+    },
+    {
+      "id": "ctx2b:83e345f9",
+      "seg": "ctx2b",
+      "text": "In the US, the Model Y Standard launched at thirty-nine thousand nine hundred ninety dollars.",
+      "status": "verified",
+      "sources": [
+        "IEV-MYSTD",
+        "TC-MYSTD"
+      ],
+      "note": "CORRIGIDO de 'starts at': preço de lançamento nos EUA em 7/10/2025 (InsideEVs, TechCrunch). Não conferimos o preço vigente em dez/2026, por isso 'launched at'."
+    },
+    {
+      "id": "bat4:95f7a25a",
+      "seg": "bat4",
+      "text": "About a hundred and seventy Blade cells, lying side by side in the pack.",
+      "status": "verified",
+      "sources": [
+        "EVDB-SL7",
+        "MKL-SEAL"
+      ],
+      "note": "CORRIGIDO de 'About a hundred'. 172 células no pack 82,5 kWh (Sealion 7/Seal). A cena deve mostrar ~170 lâminas; no e-Platform 3.0 elas correm no sentido frente-trás, em duas fileiras (Battery Design), não de lado a lado do carro."
+    },
+    {
+      "id": "fab4:0c02581a",
+      "seg": "fab4",
+      "text": "It holds the mold shut with about six thousand tonnes of force.",
+      "status": "verified",
+      "sources": [
+        "EK-GP21",
+        "DN-370"
+      ],
+      "note": "CORRIGIDO de 'about six thousand one hundred'. Electrek: 55.000–61.000 kN = 5.600–6.200 tf; Design News: 5.500 e 6.200 t. '6.100' é o nome do modelo (OL 6100 CS, Foundry), mas a força exata não tem 2 fontes."
+    },
+    {
+      "id": "case9:5e4c2198",
+      "seg": "case9",
+      "text": "A young man named Wang Chuanfu founds a battery company called BYD.",
+      "status": "verified",
+      "sources": [
+        "CNC-HIST",
+        "IC-WANG",
+        "GN-WANG"
+      ],
+      "note": "CORRIGIDO de 'A twenty-nine-year-old'. Ano de nascimento diverge entre fontes (CarNewsChina: 1965; Interconnect/Wikipedia: fev/1966): idade em 1995 entre 28 e 30."
+    },
+    {
+      "id": "case9:81501259",
+      "seg": "case9",
+      "text": "The money to start comes from his cousin.",
+      "status": "verified",
+      "sources": [
+        "IC-WANG",
+        "CNC-HIST",
+        "GN-WANG"
+      ],
+      "note": "CORRIGIDO de 'is a loan from his cousin'. Interconnect: 'a 250,000 RMB loan from a cousin'; CarNewsChina: o financiador foi Lv Xiangyang; Gulf News: Lv Xiangyang é primo e cofundador. O 'empréstimo' só tem 1 fonte não-Wikipedia; 'dinheiro do primo' tem 3."
+    }
+  ],
+  "editor_review": {
+    "by": "Shi",
+    "date": "2026-12-05",
+    "hash": "83457de55b88"
+  }
+}
